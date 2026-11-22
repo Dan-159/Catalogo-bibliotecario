@@ -10,6 +10,13 @@
 #include "avl.h"
 #include "bplus.h"
 
+#include "Opcion8/mostrarRecorridos.h"
+#include "Opcion9/mostrarEstadisticas.h"
+#include "Opcion10/demostrarCasoDegenerado.h"
+#include "Opcion11/probarOperacionesYRotacionesAVL.h"
+#include "Opcion12/mostrarHojasBPlus.h"
+#include "Opcion13/probarOperacionesBPlus.h"
+
 void mostrarMenu(void);
 int leerOpcion(void);
 void leerCadena(const char *mensaje, char *destino, int tamano);
@@ -23,13 +30,18 @@ void eliminarLibro(NodoABB **raizABB, NodoAVL **raizAVL,
 void modificarLibro(NodoAVL *raizAVL, NodoBPlus **raizBPlus);
 void consultarLibro(NodoAVL *raizAVL);
 void consultarAutor(NodoABB *raizABB);
-void mostrarRecorridos(NodoABB *raizABB, NodoAVL *raizAVL);
-void mostrarEstadisticas(NodoABB *raizABB, NodoAVL *raizAVL,
-                         NodoBPlus *raizBPlus, EstadisticasAVL *estadisticas);
+
 void consultarRango(NodoBPlus *raizBPlus);
-void probarOperacionesBPlus(void);
-void demostrarCasoDegenerado(void);
-void probarOperacionesYRotacionesAVL(void);
+
+void limpiarpantalla()
+{
+    #ifdef _WIN32
+        system("cls");
+    #else
+        printf("\033[2J\033[H");
+        fflush(stdout);
+    #endif
+}
 
 int main(void) {
     NodoABB *raizABB;
@@ -45,22 +57,28 @@ int main(void) {
 
     do {
         mostrarMenu();
-        opcion = leerOpcion();
+        opcion = leerOpcion(); // Arreglar aquí, cuando pulsas "Enter" sin introducir nada, se cierra el programa, se supone
+                            // que debería suceder solo con "0"
 
         switch (opcion) {
             case 1:
+                limpiarpantalla();
                 registrarLibro(&raizABB, &raizAVL, &raizBPlus, &estadisticas);
                 break;
             case 2:
+                limpiarpantalla();
                 eliminarLibro(&raizABB, &raizAVL, &raizBPlus, &estadisticas);
                 break;
             case 3:
+                limpiarpantalla();
                 modificarLibro(raizAVL, &raizBPlus);
                 break;
             case 4:
+                limpiarpantalla();
                 consultarLibro(raizAVL);
                 break;
             case 5:
+                limpiarpantalla();
                 printf("\n--- LIBROS ORDENADOS POR ISBN (INDICE AVL) ---\n");
                 if (raizAVL == NULL) {
                     printf("El catalogo esta vacio.\n");
@@ -69,45 +87,54 @@ int main(void) {
                 }
                 break;
             case 6:
+                limpiarpantalla();
                 consultarRango(raizBPlus);
                 break;
             case 7:
+                limpiarpantalla();
                 consultarAutor(raizABB);
                 break;
-            case 8:
+            case 8: //case 8, 9, 10, 11, 12, 13: ordenamiento del código hecho por Renzo
+                // falta arreglar por qué se limpiar la pantalla después de imprimir los datos
+                limpiarpantalla();
                 mostrarRecorridos(raizABB, raizAVL);
                 break;
             case 9:
+                limpiarpantalla();
                 mostrarEstadisticas(raizABB, raizAVL, raizBPlus, &estadisticas);
                 break;
             case 10:
+                limpiarpantalla();
                 demostrarCasoDegenerado();
                 break;
             case 11:
+                limpiarpantalla();
                 probarOperacionesYRotacionesAVL();
                 break;
             case 12:
+                // falta arreglar por qué se limpiar la pantalla después de imprimir los datos
+                limpiarpantalla();
                 mostrarHojasBPlus(raizBPlus);
                 break;
             case 13:
+                limpiarpantalla();
                 probarOperacionesBPlus();
                 break;
             case 0:
+                limpiarpantalla();
                 printf("\nCerrando el catalogo bibliotecario...\n");
                 break;
             default:
                 printf("\nOpcion no valida.\n");
         }
-
         if (opcion != 0) {
             printf("\nPresione ENTER para continuar...");
             {
                 char pausa[8];
                 fgets(pausa, sizeof(pausa), stdin);
             }
-            system ("cls");
+            limpiarpantalla();
         }
-
     } while (opcion != 0);
 
     /*
@@ -452,68 +479,7 @@ void consultarAutor(NodoABB *raizABB) {
     }
 }
 
-void mostrarRecorridos(NodoABB *raizABB, NodoAVL *raizAVL) {
-    if (raizABB == NULL && raizAVL == NULL) {
-        printf("Los indices estan vacios.\n");
-        return;
-    }
 
-    printf("\n========== RECORRIDOS ABB ==========" );
-    if (raizABB == NULL) {
-        printf("\nABB vacio.\n");
-    } else {
-        printf("\n--- INORDEN ---\n");
-        inordenABB(raizABB);
-        printf("\n--- PREORDEN ---\n");
-        preordenABB(raizABB);
-        printf("\n--- POSTORDEN ---\n");
-        postordenABB(raizABB);
-    }
-
-    printf("\n========== RECORRIDOS AVL ==========");
-    if (raizAVL == NULL) {
-        printf("\nAVL vacio.\n");
-    } else {
-        printf("\n--- INORDEN ---\n");
-        inordenAVL(raizAVL);
-        printf("\n--- PREORDEN ---\n");
-        preordenAVL(raizAVL);
-        printf("\n--- POSTORDEN ---\n");
-        postordenAVL(raizAVL);
-    }
-}
-
-void mostrarEstadisticas(
-    NodoABB *raizABB,
-    NodoAVL *raizAVL,
-    NodoBPlus *raizBPlus,
-    EstadisticasAVL *estadisticas
-) {
-    printf("\n--- COMPARACION DE ESTADISTICAS ---\n");
-    printf("Cantidad de libros ABB: %d\n", contarNodosABB(raizABB));
-    printf("Altura ABB: %d nivel(es)\n", alturaABB(raizABB));
-    printf("Cantidad de libros AVL: %d\n", contarNodosAVL(raizAVL));
-    printf("Altura AVL: %d nivel(es)\n", alturaAVL(raizAVL));
-
-    printf("\n--- ROTACIONES ACUMULADAS DEL AVL ---\n");
-    printf("Casos LL: %lu\n", estadisticas->casosLL);
-    printf("Casos RR: %lu\n", estadisticas->casosRR);
-    printf("Casos LR: %lu\n", estadisticas->casosLR);
-    printf("Casos RL: %lu\n", estadisticas->casosRL);
-    printf("Reequilibrios simples: %lu\n", estadisticas->rotacionesSimples);
-    printf("Reequilibrios dobles: %lu\n", estadisticas->rotacionesDobles);
-    printf("Rotaciones primitivas ejecutadas: %lu\n",
-           totalRotacionesPrimitivasAVL(estadisticas));
-    printf("Nota: una rotacion doble equivale a dos rotaciones primitivas.\n");
-
-    printf("\n--- ESTADISTICAS DEL B+ (INDICE POR ANIO) ---\n");
-    printf("Libros indexados: %d\n", contarLibrosBPlus(raizBPlus));
-    printf("Altura B+: %d nivel(es)\n", alturaBPlus(raizBPlus));
-    printf("Nodos B+: %d\n", contarNodosBPlus(raizBPlus));
-    printf("Hojas B+: %d\n", contarHojasBPlus(raizBPlus));
-    printf("Validacion estructural: %s\n",
-           validarBPlus(raizBPlus) ? "CORRECTA" : "ERROR");
-}
 
 /* Consulta inclusiva por intervalo de anios mediante las hojas enlazadas. */
 void consultarRango(NodoBPlus *raizBPlus) {
@@ -539,278 +505,4 @@ void consultarRango(NodoBPlus *raizBPlus) {
     if (consultarRangoBPlus(raizBPlus, anioInicial, anioFinal) == 0) {
         printf("No se encontraron libros en ese intervalo.\n");
     }
-}
-
-/* Prueba insercion, busqueda, duplicados, rangos, eliminacion y fusiones. */
-void probarOperacionesBPlus(void) {
-    Libro datos[40];
-    Libro duplicado;
-    NodoBPlus *raiz;
-    int orden[40];
-    int i;
-    int indice;
-    int correctas;
-    int esperado;
-    int real;
-    Libro *encontrado;
-
-    raiz = NULL;
-    correctas = 1;
-
-    printf("\n--- PRUEBAS AUTOMATICAS DEL ARBOL B+ ---\n");
-
-    /* La permutacion 17*i mod 40 evita insertar en orden de clave. */
-    for (i = 0; i < 40; i++) {
-        sprintf(datos[i].isbn, "97800000%04d", i + 1);
-        sprintf(datos[i].titulo, "Libro de prueba %d", i + 1);
-        strcpy(datos[i].autor, "Autor de prueba");
-        datos[i].anio = 1980 + ((i * 13) % 25);
-        orden[i] = (i * 17) % 40;
-    }
-
-    for (i = 0; i < 40; i++) {
-        indice = orden[i];
-        if (!insertarBPlus(&raiz, &datos[indice]) || !validarBPlus(raiz)) {
-            correctas = 0;
-            break;
-        }
-    }
-
-    printf("Insercion de 40 libros y validacion tras cada insercion: %s\n",
-           correctas ? "CORRECTA" : "FALLIDA");
-    printf("Cantidad de registros: %d; altura: %d; hojas: %d.\n",
-           contarLibrosBPlus(raiz), alturaBPlus(raiz), contarHojasBPlus(raiz));
-
-    encontrado = buscarBPlus(raiz, datos[19].anio, datos[19].isbn);
-    printf("Busqueda por clave compuesta (anio, ISBN): %s\n",
-           encontrado == &datos[19] ? "CORRECTA" : "FALLIDA");
-
-    duplicado = datos[19];
-    printf("Rechazo de clave compuesta duplicada: %s\n",
-           !insertarBPlus(&raiz, &duplicado) ? "CORRECTO" : "FALLIDO");
-
-    esperado = 0;
-    for (i = 0; i < 40; i++) {
-        if (datos[i].anio >= 1990 && datos[i].anio <= 2000) esperado++;
-    }
-    real = contarRangoBPlus(raiz, 1990, 2000);
-    printf("Consulta de rango 1990-2000: %s (%d registros).\n",
-           real == esperado ? "CORRECTA" : "FALLIDA", real);
-
-    /* Elimina en orden distinto para ejercitar prestamos y fusiones. */
-    for (i = 0; i < 40; i++) {
-        indice = (i * 13) % 40;
-        if (!eliminarBPlus(&raiz, datos[indice].anio, datos[indice].isbn) ||
-            buscarBPlus(raiz, datos[indice].anio, datos[indice].isbn) != NULL ||
-            !validarBPlus(raiz)) {
-            correctas = 0;
-            break;
-        }
-    }
-
-    printf("Eliminacion de 40 registros y validacion tras cada eliminacion: %s\n",
-           correctas && raiz == NULL ? "CORRECTA" : "FALLIDA");
-    printf("Estado final: %d libros, altura %d.\n",
-           contarLibrosBPlus(raiz), alturaBPlus(raiz));
-
-    liberarNodosBPlus(raiz);
-}
-
-/* Compara dos estructuras temporales, sin modificar el catalogo principal. */
-void demostrarCasoDegenerado(void) {
-    Libro datos[7] = {
-        {"0000000001", "Libro 1", "Autor A", 2001},
-        {"0000000002", "Libro 2", "Autor A", 2002},
-        {"0000000003", "Libro 3", "Autor A", 2003},
-        {"0000000004", "Libro 4", "Autor A", 2004},
-        {"0000000005", "Libro 5", "Autor A", 2005},
-        {"0000000006", "Libro 6", "Autor A", 2006},
-        {"0000000007", "Libro 7", "Autor A", 2007}
-    };
-    NodoABB *abbPrueba;
-    NodoAVL *avlPrueba;
-    EstadisticasAVL estadisticasPrueba;
-    int i;
-
-    abbPrueba = NULL;
-    avlPrueba = NULL;
-    inicializarEstadisticasAVL(&estadisticasPrueba);
-
-    printf("\n--- CASO DEGENERADO: ISBN ASCENDENTES ---\n");
-    printf("Se insertan los mismos 7 ISBN en ABB y AVL.\n");
-
-    for (i = 0; i < 7; i++) {
-        if (!insertarABB(&abbPrueba, &datos[i])) {
-            printf("Error al construir el ABB temporal.\n");
-            liberarNodosABB(abbPrueba);
-            liberarNodosAVL(avlPrueba);
-            return;
-        }
-
-        if (!insertarAVL(&avlPrueba, &datos[i], &estadisticasPrueba)) {
-            printf("Error al construir el AVL temporal.\n");
-            liberarNodosABB(abbPrueba);
-            liberarNodosAVL(avlPrueba);
-            return;
-        }
-    }
-
-    printf("\nABB (girado 90 grados):\n");
-    mostrarEstructuraABB(abbPrueba, 0);
-
-    printf("\nAVL (girado 90 grados; se indica altura y FE):\n");
-    mostrarEstructuraAVL(avlPrueba, 0);
-
-    printf("\nResultado ABB: %d nodos, altura %d.\n",
-           contarNodosABB(abbPrueba), alturaABB(abbPrueba));
-    printf("Resultado AVL: %d nodos, altura %d.\n",
-           contarNodosAVL(avlPrueba), alturaAVL(avlPrueba));
-    printf("Rotaciones primitivas del AVL: %lu.\n",
-           totalRotacionesPrimitivasAVL(&estadisticasPrueba));
-
-    printf("\nEn el ABB la altura llega a n porque las claves se insertan ordenadas.\n");
-    printf("El AVL reorganiza los nodos para conservar una altura O(log n).\n");
-
-    /* Los libros son un arreglo local; solo se liberan nodos de los arboles. */
-    liberarNodosABB(abbPrueba);
-    liberarNodosAVL(avlPrueba);
-}
-
-/* Prueba cada uno de los cuatro casos de reequilibrio. */
-static void demostrarCasoRotacion(
-    const char *nombre,
-    Libro datos[3],
-    int secuencia[3]
-) {
-    NodoAVL *raiz;
-    EstadisticasAVL estadisticas;
-    int i;
-
-    raiz = NULL;
-    inicializarEstadisticasAVL(&estadisticas);
-
-    for (i = 0; i < 3; i++) {
-        if (!insertarAVL(&raiz, &datos[secuencia[i]], &estadisticas)) {
-            printf("No se pudo completar la prueba %s.\n", nombre);
-            liberarNodosAVL(raiz);
-            return;
-        }
-    }
-
-    printf("\nCaso %s: raiz final %s, altura %d.\n",
-           nombre, raiz->libro->isbn, alturaAVL(raiz));
-    printf("  LL=%lu, RR=%lu, LR=%lu, RL=%lu; primitivas=%lu.\n",
-           estadisticas.casosLL, estadisticas.casosRR,
-           estadisticas.casosLR, estadisticas.casosRL,
-           totalRotacionesPrimitivasAVL(&estadisticas));
-    mostrarEstructuraAVL(raiz, 0);
-
-    liberarNodosAVL(raiz);
-}
-
-/* Pruebas autocontenidas: usan Libros locales y no afectan al catalogo. */
-void probarOperacionesYRotacionesAVL(void) {
-    Libro datos[5] = {
-        {"0000000030", "Libro 30", "Autor T", 2000},
-        {"0000000020", "Libro 20", "Autor T", 2001},
-        {"0000000040", "Libro 40", "Autor T", 2002},
-        {"0000000010", "Libro 10", "Autor T", 2003},
-        {"0000000025", "Libro 25", "Autor T", 2004}
-    };
-    Libro duplicado;
-    Libro *encontrado;
-    Libro *eliminado;
-    NodoAVL *raiz;
-    EstadisticasAVL estadisticas;
-    int secuenciaLL[3] = {2, 1, 0};
-    int secuenciaRR[3] = {0, 1, 2};
-    int secuenciaLR[3] = {2, 0, 1};
-    int secuenciaRL[3] = {0, 2, 1};
-    int insercionesCorrectas;
-
-    printf("\n--- PRUEBAS AUTOMATICAS DEL AVL ---\n");
-
-    /* Las secuencias producen respectivamente LL, RR, LR y RL. */
-    {
-        Libro ll[3] = {
-            {"0000000010", "10", "Prueba", 2000},
-            {"0000000020", "20", "Prueba", 2000},
-            {"0000000030", "30", "Prueba", 2000}
-        };
-        Libro rr[3] = {
-            {"0000000010", "10", "Prueba", 2000},
-            {"0000000020", "20", "Prueba", 2000},
-            {"0000000030", "30", "Prueba", 2000}
-        };
-        Libro lr[3] = {
-            {"0000000010", "10", "Prueba", 2000},
-            {"0000000020", "20", "Prueba", 2000},
-            {"0000000030", "30", "Prueba", 2000}
-        };
-        Libro rl[3] = {
-            {"0000000010", "10", "Prueba", 2000},
-            {"0000000020", "20", "Prueba", 2000},
-            {"0000000030", "30", "Prueba", 2000}
-        };
-
-        demostrarCasoRotacion("LL", ll, secuenciaLL);
-        demostrarCasoRotacion("RR", rr, secuenciaRR);
-        demostrarCasoRotacion("LR", lr, secuenciaLR);
-        demostrarCasoRotacion("RL", rl, secuenciaRL);
-    }
-
-    printf("\n--- PRUEBA DE INSERCION, BUSQUEDA Y ELIMINACION ---\n");
-    raiz = NULL;
-    inicializarEstadisticasAVL(&estadisticas);
-    insercionesCorrectas = 1;
-
-    if (!insertarAVL(&raiz, &datos[0], &estadisticas) ||
-        !insertarAVL(&raiz, &datos[1], &estadisticas) ||
-        !insertarAVL(&raiz, &datos[2], &estadisticas) ||
-        !insertarAVL(&raiz, &datos[3], &estadisticas) ||
-        !insertarAVL(&raiz, &datos[4], &estadisticas)) {
-        insercionesCorrectas = 0;
-    }
-
-    printf("Insercion de 5 libros: %s\n",
-           insercionesCorrectas ? "CORRECTA" : "FALLIDA");
-
-    strcpy(duplicado.isbn, "0000000020");
-    strcpy(duplicado.titulo, "Duplicado");
-    strcpy(duplicado.autor, "Autor T");
-    duplicado.anio = 2020;
-
-    printf("Rechazo de ISBN duplicado: %s\n",
-           !insertarAVL(&raiz, &duplicado, &estadisticas) ? "CORRECTO" : "FALLIDO");
-
-    encontrado = buscarAVL(raiz, "0000000025");
-    printf("Busqueda de ISBN existente: %s\n",
-           encontrado == &datos[4] ? "CORRECTA" : "FALLIDA");
-
-    eliminado = NULL;
-    printf("Eliminacion de nodo con dos hijos: ");
-    if (eliminarAVL(&raiz, "0000000020", &eliminado, &estadisticas) &&
-        eliminado == &datos[1] &&
-        buscarAVL(raiz, "0000000020") == NULL &&
-        buscarAVL(raiz, "0000000025") == &datos[4]) {
-        printf("CORRECTA\n");
-    } else {
-        printf("FALLIDA\n");
-    }
-
-    eliminado = NULL;
-    printf("Eliminacion de nodo hoja: ");
-    if (eliminarAVL(&raiz, "0000000010", &eliminado, &estadisticas) &&
-        eliminado == &datos[3] &&
-        buscarAVL(raiz, "0000000010") == NULL) {
-        printf("CORRECTA\n");
-    } else {
-        printf("FALLIDA\n");
-    }
-
-    printf("Cantidad final esperada de nodos: 3; cantidad real: %d.\n",
-           contarNodosAVL(raiz));
-    printf("Altura final del arbol de prueba: %d.\n", alturaAVL(raiz));
-
-    liberarNodosAVL(raiz);
 }

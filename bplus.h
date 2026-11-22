@@ -29,7 +29,6 @@ int eliminarBPlus(NodoBPlus **raiz, int anio, const char *isbn);
 
 int consultarRangoBPlus(NodoBPlus *raiz, int anioInicial, int anioFinal);
 int contarRangoBPlus(NodoBPlus *raiz, int anioInicial, int anioFinal);
-void mostrarHojasBPlus(NodoBPlus *raiz);
 
 int alturaBPlus(NodoBPlus *raiz);
 int contarNodosBPlus(NodoBPlus *raiz);
