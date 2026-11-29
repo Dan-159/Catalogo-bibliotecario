@@ -1,0 +1,55 @@
+# Project: Proyecto 1
+# Makefile created by Dev-C++ 5.11
+
+CPP      = g++.exe
+CC       = gcc.exe
+WINDRES  = windres.exe
+OBJ      = abb.o avl.o bplus.o main.o Opcion8/mostrarRecorridos.o Opcion9/mostrarEstadisticas.o Opcion10/demostrarCasoDegenerado.o Opcion11/probarOperacionesYRotacionesAVL.o Opcion12/mostrarHojasBPlus.o Opcion13/probarOperacionesBPlus.o
+LINKOBJ  = abb.o avl.o bplus.o main.o Opcion8/mostrarRecorridos.o Opcion9/mostrarEstadisticas.o Opcion10/demostrarCasoDegenerado.o Opcion11/probarOperacionesYRotacionesAVL.o Opcion12/mostrarHojasBPlus.o Opcion13/probarOperacionesBPlus.o
+LIBS     = -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib" -L"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/lib" -static-libgcc
+INCS     = -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include" -I"C:/Users/jmapa/Desktop/Catalogo-bibliotecario-renzo"
+CXXINCS  = -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/x86_64-w64-mingw32/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include" -I"C:/Program Files (x86)/Dev-Cpp/MinGW64/lib/gcc/x86_64-w64-mingw32/4.9.2/include/c++" -I"C:/Users/jmapa/Desktop/Catalogo-bibliotecario-renzo"
+BIN      = "Proyecto 1.exe"
+CXXFLAGS = $(CXXINCS) 
+CFLAGS   = $(INCS) 
+RM       = rm.exe -f
+
+.PHONY: all all-before all-after clean clean-custom
+
+all: all-before $(BIN) all-after
+
+clean: clean-custom
+	${RM} $(OBJ) $(BIN)
+
+$(BIN): $(OBJ)
+	$(CPP) $(LINKOBJ) -o $(BIN) $(LIBS)
+
+abb.o: abb.c
+	$(CPP) -c abb.c -o abb.o $(CXXFLAGS)
+
+avl.o: avl.c
+	$(CPP) -c avl.c -o avl.o $(CXXFLAGS)
+
+bplus.o: bplus.c
+	$(CPP) -c bplus.c -o bplus.o $(CXXFLAGS)
+
+main.o: main.c
+	$(CPP) -c main.c -o main.o $(CXXFLAGS)
+
+Opcion8/mostrarRecorridos.o: Opcion8/mostrarRecorridos.c
+	$(CPP) -c Opcion8/mostrarRecorridos.c -o Opcion8/mostrarRecorridos.o $(CXXFLAGS)
+
+Opcion9/mostrarEstadisticas.o: Opcion9/mostrarEstadisticas.c
+	$(CPP) -c Opcion9/mostrarEstadisticas.c -o Opcion9/mostrarEstadisticas.o $(CXXFLAGS)
+
+Opcion10/demostrarCasoDegenerado.o: Opcion10/demostrarCasoDegenerado.c
+	$(CPP) -c Opcion10/demostrarCasoDegenerado.c -o Opcion10/demostrarCasoDegenerado.o $(CXXFLAGS)
+
+Opcion11/probarOperacionesYRotacionesAVL.o: Opcion11/probarOperacionesYRotacionesAVL.c
+	$(CPP) -c Opcion11/probarOperacionesYRotacionesAVL.c -o Opcion11/probarOperacionesYRotacionesAVL.o $(CXXFLAGS)
+
+Opcion12/mostrarHojasBPlus.o: Opcion12/mostrarHojasBPlus.c
+	$(CPP) -c Opcion12/mostrarHojasBPlus.c -o Opcion12/mostrarHojasBPlus.o $(CXXFLAGS)
+
+Opcion13/probarOperacionesBPlus.o: Opcion13/probarOperacionesBPlus.c
+	$(CPP) -c Opcion13/probarOperacionesBPlus.c -o Opcion13/probarOperacionesBPlus.o $(CXXFLAGS)
