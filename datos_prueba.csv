@@ -1,0 +1,1001 @@
+isbn,titulo,autor,anio
+9780000000019,Introduccion a algoritmos,Cormen,2009
+9780000000026,Estructuras de datos en C,Tenenbaum,1993
+9780000000033,El lenguaje C,Kernighan,1988
+9780000000040,Algoritmos en C,Sedgewick,1998
+9780000000057,Estructuras de datos con C,Tenenbaum,2014
+9780262046305,Introduction to Algorithms 4th Ed,Cormen,2022
+9780201896831,The Art of Computer Programming Vol 1,Knuth,1997
+9780201896848,The Art of Computer Programming Vol 2,Knuth,1997
+9780201896855,The Art of Computer Programming Vol 3,Knuth,1998
+9780132847377,Data Structures and Algorithm Analysis in C,Weiss,1997
+9780132576277,Data Structures and Algorithm Analysis in C++,Weiss,2014
+9788448156459,Estructuras de datos en C,Joyanes,2007
+9788448161262,Fundamentos de programacion,Joyanes,2008
+9780131103627,The C Programming Language 2nd Ed,Kernighan,1988
+9780201615869,The Practice of Programming,Kernighan,1999
+9780201314526,Algorithms in C Parts 1-4,Sedgewick,1998
+9780321573513,Algorithms 4th Ed,Sedgewick,2011
+9780198099307,Data Structures Using C 2nd Ed,Thareja,2014
+9780073523323,Database System Concepts,Silberschatz,2010
+9781260084504,Database System Concepts 7th Ed,Silberschatz,2019
+9780133594140,Computer Networking,Kurose,2016
+9780134092669,Operating Systems Design and Implementation,Tanenbaum,2006
+9780133591620,Modern Operating Systems 4th Ed,Tanenbaum,2014
+9780321486813,Compilers Principles Techniques and Tools,Aho,2006
+9780201000238,The Design and Analysis of Computer Algorithms,Aho,1974
+9780262033848,Introduction to Algorithms 3rd Ed,Cormen,2009
+9780132126953,Computer Networks 5th Ed,Tanenbaum,2010
+9780128122754,Computer Organization and Design,Patterson,2017
+9780134494166,Clean Architecture,Martin,2017
+9780132350884,Clean Code,Martin,2008
+9792875465039,Matematicas para Computacion - Casos de Estudio 1a Ed,Kernighan,1971
+9784307449557,Arquitectura de Computadoras - Casos de Estudio 2a Ed,Russell,2025
+9788896311844,Programacion de Sistemas - Guia Universitaria 6a Ed,Kernighan,1993
+9786302681550,Introduccion a Lenguaje C - Volumen I 6a Ed,Tanenbaum,2008
+9792705356353,Sistemas Distribuidos - Edicion Revisada 2a Ed,Tanenbaum,1971
+9786245430437,Teoria de Grafos - Volumen II 4a Ed,Bishop,1991
+9786892527733,Inteligencia Artificial - Enfoque Practico 5a Ed,Cormen,2012
+9786558961093,Analisis de Algoritmos - Enfoque Practico 5a Ed,Dasgupta,2016
+9785548595454,Compiladores e Interpretes - Fundamentos 4a Ed,Thareja,1995
+9798992544862,Ingenieria de Software - Volumen I 4a Ed,Garcia-Molina,2012
+9781573640770,Mineria de Datos - Fundamentos 3a Ed,Dijkstra,1977
+9787600524297,Metodos Numericos - Curso Completo 2a Ed,Sipser,2005
+9793303587477,Programacion de Sistemas - Manual Tecnico 6a Ed,Schildt,1972
+9789717996011,Arquitectura de Computadoras - Fundamentos 2a Ed,Kernighan,1995
+9788513519387,Compiladores e Interpretes - Curso Completo 4a Ed,Ullman,1974
+9783224654204,Programacion de Sistemas - Volumen II 6a Ed,Garcia-Molina,2002
+9787563677757,Criptografia Aplicada - Volumen II 6a Ed,Stroustrup,2017
+9794109258264,Programacion Concurrente - Casos de Estudio 5a Ed,Kurose,1970
+9786510516378,Analisis de Algoritmos - Enfoque Practico 5a Ed,Aho,1992
+9795050882102,Inteligencia Artificial - Teoria y Aplicaciones 5a Ed,Ullman,1975
+9781089887409,Teoria de Grafos - Volumen I 4a Ed,Kernighan,1990
+9781472278616,Seguridad Informatica - Curso Completo 1a Ed,Schildt,2002
+9789922947150,Algoritmos y Estructuras de Datos - Volumen II 1a Ed,Kurose,2016
+9786727758875,Compiladores e Interpretes - Volumen II 4a Ed,Stallings,1985
+9786730798165,Inteligencia Artificial - Manual Tecnico 5a Ed,Norvig,1982
+9781929416783,Fundamentos de Redes - Problemas Resueltos 3a Ed,Weiss,2005
+9789510045312,Computacion Grafica - Casos de Estudio 5a Ed,Thareja,2001
+9785751285012,Arboles Balanceados e Indices - Fundamentos 6a Ed,Kurose,1983
+9781115377713,Diseno de Sistemas Operativos - Principios Modernos 1a Ed,Dasgupta,2020
+9781948158763,Bases de Datos Relacionales - Manual Tecnico 3a Ed,Goodfellow,2020
+9788162299715,Sistemas Distribuidos - Enfoque Practico 2a Ed,Skiena,2008
+9787470707479,Analisis de Algoritmos - Casos de Estudio 5a Ed,Dijkstra,1984
+9792212916279,Programacion Concurrente - Curso Completo 5a Ed,Kernighan,2004
+9791788604009,Programacion Concurrente - Principios Modernos 5a Ed,Dasgupta,2024
+9784587000202,Mineria de Datos - Guia Universitaria 3a Ed,Dijkstra,1975
+9782252994924,Programacion Concurrente - Edicion Revisada 5a Ed,Silberschatz,2005
+9787987133372,Introduccion a Lenguaje C - Teoria y Aplicaciones 6a Ed,Hopcroft,2000
+9781429962452,Bases de Datos Relacionales - Enfoque Practico 3a Ed,Silberschatz,1968
+9786806305662,Criptografia Aplicada - Enfoque Practico 6a Ed,Bishop,2003
+9781092429887,Arquitectura de Computadoras - Enfoque Practico 2a Ed,Hopcroft,2018
+9798526735926,Introduccion a Lenguaje C - Principios Modernos 6a Ed,Aho,1982
+9786895905408,Optimizacion Combinatoria - Edicion Revisada 4a Ed,Bentley,1988
+9783928719605,Ingenieria de Software - Teoria y Aplicaciones 4a Ed,Skiena,2003
+9789780892234,Computacion Grafica - Casos de Estudio 5a Ed,Hoare,1984
+9786457231624,Diseno de Sistemas Operativos - Fundamentos 1a Ed,Cormen,1990
+9787361790283,Compiladores e Interpretes - Manual Tecnico 4a Ed,Bentley,1987
+9795800582122,Programacion Concurrente - Edicion Revisada 5a Ed,Ritchie,1993
+9786655186085,Computacion Grafica - Guia Universitaria 5a Ed,Schildt,1967
+9792136443851,Teoria de Grafos - Curso Completo 4a Ed,Cormen,2009
+9787042028117,Bases de Datos Relacionales - Volumen I 3a Ed,Wirth,2021
+9782710566168,Matematicas para Computacion - Problemas Resueltos 1a Ed,Tenenbaum,1987
+9781058504702,Compiladores e Interpretes - Edicion Revisada 4a Ed,Goodfellow,2006
+9784946839535,Diseno de Sistemas Operativos - Problemas Resueltos 1a Ed,Kernighan,1988
+9786241478433,Teoria de Automatas - Curso Completo 3a Ed,Silberschatz,1965
+9789929380141,Teoria de Grafos - Volumen I 4a Ed,Bishop,1994
+9785397073868,Diseno de Sistemas Operativos - Edicion Revisada 1a Ed,Cormen,2011
+9788415679707,Arboles Balanceados e Indices - Volumen I 6a Ed,Pike,1984
+9786140238169,Estructuras Discretas - Guia Universitaria 2a Ed,Tarjan,1982
+9785926082460,Criptografia Aplicada - Fundamentos 6a Ed,Aho,1995
+9781181706561,Estructuras Discretas - Principios Modernos 2a Ed,Tarjan,2012
+9787491003697,Estructuras Discretas - Enfoque Practico 2a Ed,Hoare,1987
+9784178308625,Estructuras Discretas - Casos de Estudio 2a Ed,Sommerville,1974
+9783731087779,Teoria de Grafos - Casos de Estudio 4a Ed,Tanenbaum,1993
+9784161416085,Matematicas para Computacion - Teoria y Aplicaciones 1a Ed,Cormen,1977
+9794786004802,Computacion Grafica - Volumen II 5a Ed,Liskov,1985
+9786869108187,Teoria de Automatas - Volumen I 3a Ed,Tanenbaum,2005
+9785442083415,Optimizacion Combinatoria - Casos de Estudio 4a Ed,Russell,1969
+9783468582851,Computacion Grafica - Edicion Revisada 5a Ed,Ritchie,2022
+9791119862764,Fundamentos de Redes - Enfoque Practico 3a Ed,Kernighan,1984
+9783126510158,Fundamentos de Redes - Volumen II 3a Ed,Bentley,1974
+9792050860598,Seguridad Informatica - Enfoque Practico 1a Ed,Schildt,1971
+9786673642570,Teoria de Grafos - Manual Tecnico 4a Ed,Ritchie,2018
+9781049751948,Teoria de Automatas - Volumen II 3a Ed,Bishop,2024
+9781167495793,Arquitectura de Computadoras - Volumen II 2a Ed,Knuth,1965
+9789186959494,Programacion Concurrente - Problemas Resueltos 5a Ed,Hopcroft,2006
+9795423854859,Criptografia Aplicada - Problemas Resueltos 6a Ed,Weiss,2014
+9786376058647,Seguridad Informatica - Fundamentos 1a Ed,Kernighan,1979
+9783416518055,Teoria de Grafos - Enfoque Practico 4a Ed,Russell,2020
+9789858740962,Sistemas Distribuidos - Casos de Estudio 2a Ed,Dijkstra,2004
+9797352452052,Seguridad Informatica - Fundamentos 1a Ed,Wirth,2002
+9782608352347,Fundamentos de Redes - Casos de Estudio 3a Ed,Kernighan,1970
+9789363389892,Matematicas para Computacion - Guia Universitaria 1a Ed,Pressman,1969
+9789681402457,Ingenieria de Software - Enfoque Practico 4a Ed,Kernighan,2000
+9782425824843,Estructuras Discretas - Volumen I 2a Ed,Cormen,1997
+9788200625056,Computacion Grafica - Guia Universitaria 5a Ed,Cormen,2023
+9782856563502,Programacion Concurrente - Volumen II 5a Ed,Sedgewick,2024
+9783019361508,Optimizacion Combinatoria - Enfoque Practico 4a Ed,Pike,1995
+9787695960949,Programacion de Sistemas - Volumen I 6a Ed,Skiena,1996
+9788464360885,Estructuras Discretas - Problemas Resueltos 2a Ed,Sipser,1994
+9784832165854,Estructuras Discretas - Problemas Resueltos 2a Ed,Ullman,2015
+9789327676549,Algoritmos y Estructuras de Datos - Volumen I 1a Ed,Ritchie,2009
+9782034788741,Introduccion a Lenguaje C - Volumen I 6a Ed,Goodfellow,1986
+9787518029563,Introduccion a Lenguaje C - Teoria y Aplicaciones 6a Ed,Deitel,2018
+9784290666689,Criptografia Aplicada - Edicion Revisada 6a Ed,Tanenbaum,1994
+9782803386680,Estructuras Discretas - Problemas Resueltos 2a Ed,Bentley,1967
+9787679277780,Matematicas para Computacion - Enfoque Practico 1a Ed,Thareja,2025
+9787317276168,Compiladores e Interpretes - Enfoque Practico 4a Ed,Sipser,1985
+9781316652749,Teoria de Automatas - Edicion Revisada 3a Ed,Cormen,1969
+9781933264974,Programacion de Sistemas - Casos de Estudio 6a Ed,Aho,1982
+9791903671992,Algoritmos y Estructuras de Datos - Volumen II 1a Ed,Ramakrishnan,1973
+9786857356118,Compiladores e Interpretes - Teoria y Aplicaciones 4a Ed,Cormen,1996
+9783834365422,Metodos Numericos - Volumen II 2a Ed,Thareja,1971
+9784886508003,Introduccion a Lenguaje C - Volumen I 6a Ed,Wirth,1970
+9788971442791,Analisis de Algoritmos - Casos de Estudio 5a Ed,Stallings,1981
+9784445817362,Ingenieria de Software - Principios Modernos 4a Ed,Tenenbaum,1968
+9785396081932,Programacion de Sistemas - Manual Tecnico 6a Ed,Silberschatz,2000
+9792485616173,Programacion Concurrente - Volumen I 5a Ed,Cormen,1978
+9784381812346,Mineria de Datos - Problemas Resueltos 3a Ed,Schildt,2017
+9782595376029,Inteligencia Artificial - Manual Tecnico 5a Ed,Thareja,1989
+9784246063203,Bases de Datos Relacionales - Fundamentos 3a Ed,Wirth,2013
+9788435964050,Algoritmos y Estructuras de Datos - Enfoque Practico 1a Ed,Liskov,2017
+9783442657988,Teoria de Automatas - Manual Tecnico 3a Ed,Liskov,1985
+9782078748954,Matematicas para Computacion - Edicion Revisada 1a Ed,Wirth,2020
+9781941237496,Sistemas Distribuidos - Edicion Revisada 2a Ed,Stallings,1972
+9785212338493,Diseno de Sistemas Operativos - Edicion Revisada 1a Ed,Liskov,1981
+9783656305491,Metodos Numericos - Fundamentos 2a Ed,Pressman,2019
+9794335181398,Diseno de Sistemas Operativos - Guia Universitaria 1a Ed,Sedgewick,1980
+9784013612313,Estructuras Discretas - Volumen II 2a Ed,Deitel,1981
+9783305691548,Programacion Concurrente - Guia Universitaria 5a Ed,Ritchie,2003
+9782924384466,Compiladores e Interpretes - Volumen I 4a Ed,Silberschatz,2023
+9781837740000,Teoria de Grafos - Volumen I 4a Ed,Ritchie,1985
+9795794588261,Programacion de Sistemas - Volumen II 6a Ed,Sipser,2023
+9793693033158,Ingenieria de Software - Teoria y Aplicaciones 4a Ed,Hopcroft,1976
+9788653787264,Bases de Datos Relacionales - Problemas Resueltos 3a Ed,Stroustrup,2022
+9788757252408,Algoritmos y Estructuras de Datos - Volumen II 1a Ed,Hoare,1993
+9793100321601,Diseno de Sistemas Operativos - Curso Completo 1a Ed,Tarjan,1969
+9786780304361,Matematicas para Computacion - Manual Tecnico 1a Ed,Bishop,1973
+9796753962238,Teoria de Automatas - Volumen II 3a Ed,Sipser,1965
+9789291618736,Computacion Grafica - Fundamentos 5a Ed,Joyanes,2002
+9788744850372,Programacion Concurrente - Manual Tecnico 5a Ed,Pressman,2022
+9783935736053,Programacion Concurrente - Fundamentos 5a Ed,Bentley,2009
+9788786933194,Teoria de Automatas - Problemas Resueltos 3a Ed,Ritchie,1969
+9783916937981,Teoria de Grafos - Fundamentos 4a Ed,Tenenbaum,1970
+9789352575220,Ingenieria de Software - Volumen II 4a Ed,Silberschatz,1981
+9788594716767,Arboles Balanceados e Indices - Guia Universitaria 6a Ed,Bentley,1970
+9785312153156,Sistemas Distribuidos - Volumen II 2a Ed,Tenenbaum,1979
+9787303768165,Fundamentos de Redes - Curso Completo 3a Ed,Dasgupta,2001
+9784550451239,Metodos Numericos - Volumen I 2a Ed,Sommerville,2016
+9785352454732,Metodos Numericos - Casos de Estudio 2a Ed,Tenenbaum,2009
+9797489992568,Teoria de Automatas - Manual Tecnico 3a Ed,Joyanes,1984
+9794683342236,Arquitectura de Computadoras - Principios Modernos 2a Ed,Dasgupta,2021
+9783973268981,Estructuras Discretas - Curso Completo 2a Ed,Ullman,1999
+9789286484889,Teoria de Automatas - Principios Modernos 3a Ed,Kurose,1975
+9781993338295,Criptografia Aplicada - Guia Universitaria 6a Ed,Sedgewick,1980
+9787598678934,Bases de Datos Relacionales - Fundamentos 3a Ed,Bishop,2020
+9787736047363,Computacion Grafica - Volumen I 5a Ed,Silberschatz,1973
+9786152562955,Seguridad Informatica - Problemas Resueltos 1a Ed,Schildt,2013
+9799041177611,Seguridad Informatica - Casos de Estudio 1a Ed,Sedgewick,1982
+9784741324977,Matematicas para Computacion - Volumen II 1a Ed,Deitel,1996
+9782712006532,Analisis de Algoritmos - Fundamentos 5a Ed,Tarjan,1983
+9782494105560,Diseno de Sistemas Operativos - Fundamentos 1a Ed,Garcia-Molina,1983
+9798916056181,Metodos Numericos - Enfoque Practico 2a Ed,Patterson,2019
+9785322794806,Fundamentos de Redes - Principios Modernos 3a Ed,Russell,1984
+9786829033634,Programacion Concurrente - Teoria y Aplicaciones 5a Ed,Bentley,1975
+9784640642547,Optimizacion Combinatoria - Edicion Revisada 4a Ed,Tenenbaum,1976
+9789743472459,Inteligencia Artificial - Principios Modernos 5a Ed,Sommerville,1971
+9794621540984,Introduccion a Lenguaje C - Problemas Resueltos 6a Ed,Ullman,2004
+9785348761769,Mineria de Datos - Principios Modernos 3a Ed,Silberschatz,1972
+9783629700780,Teoria de Grafos - Manual Tecnico 4a Ed,Deitel,1981
+9785560917401,Teoria de Automatas - Guia Universitaria 3a Ed,Pike,1995
+9784061814981,Ingenieria de Software - Fundamentos 4a Ed,Dasgupta,2010
+9785069156158,Bases de Datos Relacionales - Principios Modernos 3a Ed,Ramakrishnan,2015
+9781350582613,Fundamentos de Redes - Manual Tecnico 3a Ed,Liskov,1982
+9787351293763,Programacion Concurrente - Casos de Estudio 5a Ed,Wirth,1978
+9798318788789,Metodos Numericos - Guia Universitaria 2a Ed,Martin,1980
+9784725036964,Fundamentos de Redes - Manual Tecnico 3a Ed,Ramakrishnan,1982
+9781814569914,Ingenieria de Software - Curso Completo 4a Ed,Tanenbaum,1980
+9795968845633,Metodos Numericos - Volumen I 2a Ed,Aho,2013
+9787498696724,Computacion Grafica - Casos de Estudio 5a Ed,Bentley,1984
+9786397548295,Computacion Grafica - Volumen II 5a Ed,Stallings,2011
+9784625939648,Seguridad Informatica - Volumen I 1a Ed,Joyanes,1999
+9781952046841,Arboles Balanceados e Indices - Curso Completo 6a Ed,Martin,2014
+9786914909004,Arboles Balanceados e Indices - Edicion Revisada 6a Ed,Dijkstra,1991
+9781185267969,Computacion Grafica - Volumen II 5a Ed,Knuth,1984
+9781419744310,Ingenieria de Software - Volumen I 4a Ed,Kleinberg,2008
+9788000842318,Bases de Datos Relacionales - Casos de Estudio 3a Ed,Sedgewick,2022
+9784555302840,Estructuras Discretas - Guia Universitaria 2a Ed,Sommerville,1970
+9799148842511,Estructuras Discretas - Teoria y Aplicaciones 2a Ed,Knuth,1999
+9789238405283,Criptografia Aplicada - Edicion Revisada 6a Ed,Kurose,1985
+9788049376508,Matematicas para Computacion - Casos de Estudio 1a Ed,Stallings,2012
+9784065255100,Algoritmos y Estructuras de Datos - Casos de Estudio 1a Ed,Liskov,1965
+9782757167045,Seguridad Informatica - Casos de Estudio 1a Ed,Joyanes,1976
+9783633966196,Programacion de Sistemas - Volumen I 6a Ed,Ullman,2011
+9786399198481,Diseno de Sistemas Operativos - Principios Modernos 1a Ed,Joyanes,2002
+9787892943844,Fundamentos de Redes - Guia Universitaria 3a Ed,Tenenbaum,1970
+9787282304200,Optimizacion Combinatoria - Volumen I 4a Ed,Martin,1985
+9782915587180,Bases de Datos Relacionales - Volumen II 3a Ed,Dijkstra,1998
+9788741286990,Seguridad Informatica - Enfoque Practico 1a Ed,Aho,1998
+9789115302537,Sistemas Distribuidos - Casos de Estudio 2a Ed,Silberschatz,1971
+9787529112810,Arboles Balanceados e Indices - Edicion Revisada 6a Ed,Pike,1984
+9782349739223,Teoria de Automatas - Edicion Revisada 3a Ed,Bishop,2004
+9788137568754,Algoritmos y Estructuras de Datos - Curso Completo 1a Ed,Norvig,1985
+9788994361239,Sistemas Distribuidos - Volumen II 2a Ed,Hoare,1983
+9791388261909,Estructuras Discretas - Manual Tecnico 2a Ed,Tenenbaum,2017
+9782353992119,Diseno de Sistemas Operativos - Guia Universitaria 1a Ed,Skiena,1974
+9783028302172,Compiladores e Interpretes - Casos de Estudio 4a Ed,Kurose,1967
+9783266699119,Inteligencia Artificial - Volumen II 5a Ed,Schildt,1981
+9782828123468,Matematicas para Computacion - Enfoque Practico 1a Ed,Stallings,1965
+9781449246075,Arquitectura de Computadoras - Volumen I 2a Ed,Russell,1987
+9792238684503,Optimizacion Combinatoria - Teoria y Aplicaciones 4a Ed,Garcia-Molina,2008
+9781215271218,Programacion Concurrente - Enfoque Practico 5a Ed,Skiena,1995
+9784594552947,Teoria de Grafos - Guia Universitaria 4a Ed,Ritchie,1978
+9797912703099,Ingenieria de Software - Enfoque Practico 4a Ed,Tarjan,1998
+9796357611778,Programacion de Sistemas - Casos de Estudio 6a Ed,Schildt,1981
+9785119670689,Programacion de Sistemas - Curso Completo 6a Ed,Silberschatz,1995
+9782342527278,Algoritmos y Estructuras de Datos - Problemas Resueltos 1a Ed,Kurose,1989
+9784888377553,Inteligencia Artificial - Edicion Revisada 5a Ed,Stallings,1965
+9781362416531,Algoritmos y Estructuras de Datos - Casos de Estudio 1a Ed,Joyanes,2023
+9784668021195,Inteligencia Artificial - Enfoque Practico 5a Ed,Silberschatz,1999
+9784383795425,Matematicas para Computacion - Problemas Resueltos 1a Ed,Deitel,1979
+9788646099206,Ingenieria de Software - Teoria y Aplicaciones 4a Ed,Russell,2006
+9781798342640,Arquitectura de Computadoras - Problemas Resueltos 2a Ed,Dijkstra,2008
+9784430121733,Teoria de Automatas - Enfoque Practico 3a Ed,Wirth,1986
+9788282332828,Arquitectura de Computadoras - Principios Modernos 2a Ed,Skiena,2008
+9795720689369,Computacion Grafica - Teoria y Aplicaciones 5a Ed,Tanenbaum,2000
+9784875996385,Algoritmos y Estructuras de Datos - Volumen I 1a Ed,Martin,2003
+9784354950914,Arquitectura de Computadoras - Volumen II 2a Ed,Ritchie,1999
+9794215667288,Mineria de Datos - Teoria y Aplicaciones 3a Ed,Sipser,1968
+9783642244896,Criptografia Aplicada - Volumen I 6a Ed,Hopcroft,2011
+9794676816942,Programacion Concurrente - Manual Tecnico 5a Ed,Dasgupta,2011
+9787325186343,Matematicas para Computacion - Casos de Estudio 1a Ed,Pike,1972
+9784924022195,Inteligencia Artificial - Guia Universitaria 5a Ed,Aho,2024
+9782037708258,Analisis de Algoritmos - Volumen II 5a Ed,Stallings,1985
+9794509529056,Inteligencia Artificial - Manual Tecnico 5a Ed,Kurose,2014
+9799500081435,Programacion de Sistemas - Teoria y Aplicaciones 6a Ed,Bishop,1981
+9782332224736,Ingenieria de Software - Problemas Resueltos 4a Ed,Silberschatz,1976
+9798217660582,Criptografia Aplicada - Teoria y Aplicaciones 6a Ed,Cormen,2004
+9786582158186,Algoritmos y Estructuras de Datos - Guia Universitaria 1a Ed,Stroustrup,1975
+9782131775279,Teoria de Grafos - Edicion Revisada 4a Ed,Patterson,2019
+9796750142206,Diseno de Sistemas Operativos - Problemas Resueltos 1a Ed,Schildt,1999
+9785022946765,Sistemas Distribuidos - Volumen I 2a Ed,Kurose,2022
+9782731391671,Introduccion a Lenguaje C - Problemas Resueltos 6a Ed,Hopcroft,1996
+9784696355057,Estructuras Discretas - Problemas Resueltos 2a Ed,Ullman,1968
+9795415700898,Inteligencia Artificial - Principios Modernos 5a Ed,Aho,1980
+9785369213032,Fundamentos de Redes - Curso Completo 3a Ed,Dijkstra,1977
+9787023103512,Metodos Numericos - Guia Universitaria 2a Ed,Garcia-Molina,1999
+9784005841196,Criptografia Aplicada - Curso Completo 6a Ed,Cormen,2014
+9784872151503,Teoria de Grafos - Manual Tecnico 4a Ed,Kurose,1968
+9791141232573,Estructuras Discretas - Volumen I 2a Ed,Patterson,1969
+9789843892881,Computacion Grafica - Fundamentos 5a Ed,Ullman,2013
+9781173326968,Diseno de Sistemas Operativos - Volumen II 1a Ed,Stroustrup,1992
+9786737452664,Estructuras Discretas - Enfoque Practico 2a Ed,Weiss,1994
+9799183602989,Algoritmos y Estructuras de Datos - Teoria y Aplicaciones 1a Ed,Hopcroft,2018
+9788133131983,Inteligencia Artificial - Teoria y Aplicaciones 5a Ed,Goodfellow,1973
+9784352469661,Metodos Numericos - Problemas Resueltos 2a Ed,Russell,1968
+9788478446650,Teoria de Grafos - Volumen II 4a Ed,Hoare,1999
+9781686448089,Inteligencia Artificial - Curso Completo 5a Ed,Kurose,2011
+9781612821634,Seguridad Informatica - Teoria y Aplicaciones 1a Ed,Schildt,1989
+9785548951786,Ingenieria de Software - Edicion Revisada 4a Ed,Dijkstra,1983
+9797303836184,Analisis de Algoritmos - Teoria y Aplicaciones 5a Ed,Bentley,2003
+9787179254953,Criptografia Aplicada - Volumen I 6a Ed,Kurose,1966
+9793208484185,Fundamentos de Redes - Guia Universitaria 3a Ed,Pike,2002
+9791243869608,Criptografia Aplicada - Manual Tecnico 6a Ed,Joyanes,1987
+9781950926930,Computacion Grafica - Curso Completo 5a Ed,Knuth,1979
+9785997345488,Sistemas Distribuidos - Problemas Resueltos 2a Ed,Sommerville,2018
+9792576651762,Diseno de Sistemas Operativos - Manual Tecnico 1a Ed,Norvig,1993
+9795112949101,Compiladores e Interpretes - Casos de Estudio 4a Ed,Hoare,2025
+9796969989623,Teoria de Grafos - Problemas Resueltos 4a Ed,Pike,2000
+9781830908940,Metodos Numericos - Manual Tecnico 2a Ed,Russell,2006
+9783192935664,Diseno de Sistemas Operativos - Casos de Estudio 1a Ed,Stroustrup,2005
+9781816560759,Compiladores e Interpretes - Manual Tecnico 4a Ed,Ramakrishnan,2005
+9785331458935,Optimizacion Combinatoria - Problemas Resueltos 4a Ed,Tanenbaum,2019
+9789010581594,Arquitectura de Computadoras - Fundamentos 2a Ed,Liskov,2005
+9781238380157,Sistemas Distribuidos - Manual Tecnico 2a Ed,Sipser,1984
+9788866940661,Matematicas para Computacion - Principios Modernos 1a Ed,Martin,2006
+9787832878687,Inteligencia Artificial - Problemas Resueltos 5a Ed,Martin,2004
+9788141285081,Arboles Balanceados e Indices - Volumen II 6a Ed,Kleinberg,2021
+9782775290671,Seguridad Informatica - Volumen II 1a Ed,Hoare,1968
+9782953295733,Teoria de Grafos - Fundamentos 4a Ed,Sedgewick,1998
+9786376016616,Arquitectura de Computadoras - Teoria y Aplicaciones 2a Ed,Wirth,1989
+9784688390073,Teoria de Grafos - Volumen II 4a Ed,Garcia-Molina,1994
+9783593825335,Estructuras Discretas - Volumen II 2a Ed,Kernighan,1972
+9788614396887,Algoritmos y Estructuras de Datos - Fundamentos 1a Ed,Aho,1990
+9794612066578,Teoria de Automatas - Teoria y Aplicaciones 3a Ed,Goodfellow,2001
+9796068248836,Algoritmos y Estructuras de Datos - Fundamentos 1a Ed,Wirth,2016
+9788937256295,Ingenieria de Software - Manual Tecnico 4a Ed,Weiss,1969
+9781139702041,Mineria de Datos - Volumen II 3a Ed,Aho,2007
+9782677516114,Algoritmos y Estructuras de Datos - Volumen I 1a Ed,Deitel,2024
+9789269058007,Programacion de Sistemas - Curso Completo 6a Ed,Silberschatz,2025
+9797519047695,Teoria de Grafos - Guia Universitaria 4a Ed,Joyanes,1994
+9785503399592,Teoria de Grafos - Principios Modernos 4a Ed,Kleinberg,1974
+9786688462248,Analisis de Algoritmos - Principios Modernos 5a Ed,Silberschatz,1974
+9782444181088,Estructuras Discretas - Manual Tecnico 2a Ed,Pressman,2012
+9781147168037,Bases de Datos Relacionales - Enfoque Practico 3a Ed,Silberschatz,1983
+9786442189718,Introduccion a Lenguaje C - Teoria y Aplicaciones 6a Ed,Deitel,2006
+9793643467279,Sistemas Distribuidos - Curso Completo 2a Ed,Pressman,2003
+9788742314227,Matematicas para Computacion - Edicion Revisada 1a Ed,Sommerville,2023
+9789888669059,Criptografia Aplicada - Teoria y Aplicaciones 6a Ed,Garcia-Molina,1966
+9786502443156,Introduccion a Lenguaje C - Volumen II 6a Ed,Schildt,1965
+9785633388480,Inteligencia Artificial - Principios Modernos 5a Ed,Sipser,1965
+9797688821461,Ingenieria de Software - Manual Tecnico 4a Ed,Skiena,1981
+9797186371215,Arboles Balanceados e Indices - Principios Modernos 6a Ed,Skiena,1965
+9795174393447,Algoritmos y Estructuras de Datos - Manual Tecnico 1a Ed,Tanenbaum,2002
+9796099790014,Seguridad Informatica - Problemas Resueltos 1a Ed,Hopcroft,1984
+9789141926448,Diseno de Sistemas Operativos - Teoria y Aplicaciones 1a Ed,Schildt,1974
+9783585719888,Criptografia Aplicada - Principios Modernos 6a Ed,Stroustrup,1981
+9786318815352,Mineria de Datos - Teoria y Aplicaciones 3a Ed,Russell,2017
+9786267222065,Matematicas para Computacion - Curso Completo 1a Ed,Weiss,1976
+9789090129242,Diseno de Sistemas Operativos - Teoria y Aplicaciones 1a Ed,Ullman,1984
+9799188706545,Bases de Datos Relacionales - Volumen I 3a Ed,Sipser,1996
+9788514478607,Fundamentos de Redes - Enfoque Practico 3a Ed,Tanenbaum,1965
+9788133473571,Metodos Numericos - Curso Completo 2a Ed,Garcia-Molina,1999
+9786934534033,Programacion Concurrente - Enfoque Practico 5a Ed,Tenenbaum,1994
+9782798657284,Fundamentos de Redes - Teoria y Aplicaciones 3a Ed,Stallings,2003
+9788170601456,Fundamentos de Redes - Volumen II 3a Ed,Sipser,1980
+9785321270370,Arquitectura de Computadoras - Manual Tecnico 2a Ed,Garcia-Molina,2025
+9785491546121,Bases de Datos Relacionales - Manual Tecnico 3a Ed,Pike,2017
+9785647918048,Compiladores e Interpretes - Teoria y Aplicaciones 4a Ed,Wirth,1995
+9781230458533,Teoria de Automatas - Edicion Revisada 3a Ed,Tanenbaum,1976
+9781574168242,Optimizacion Combinatoria - Volumen I 4a Ed,Stroustrup,1995
+9783081963211,Arboles Balanceados e Indices - Guia Universitaria 6a Ed,Tenenbaum,2017
+9783894740481,Teoria de Automatas - Manual Tecnico 3a Ed,Ullman,1991
+9782925023586,Bases de Datos Relacionales - Teoria y Aplicaciones 3a Ed,Skiena,1978
+9797708973088,Arquitectura de Computadoras - Curso Completo 2a Ed,Sipser,1976
+9789811560415,Programacion de Sistemas - Volumen II 6a Ed,Garcia-Molina,2006
+9788230660478,Optimizacion Combinatoria - Volumen I 4a Ed,Kleinberg,1994
+9786149635990,Computacion Grafica - Manual Tecnico 5a Ed,Garcia-Molina,1987
+9787397785888,Fundamentos de Redes - Edicion Revisada 3a Ed,Bentley,1987
+9783532072417,Inteligencia Artificial - Volumen I 5a Ed,Norvig,2008
+9784276636422,Inteligencia Artificial - Fundamentos 5a Ed,Ritchie,2004
+9789242187083,Matematicas para Computacion - Fundamentos 1a Ed,Hopcroft,2008
+9785567339558,Bases de Datos Relacionales - Manual Tecnico 3a Ed,Knuth,2014
+9798702363905,Estructuras Discretas - Edicion Revisada 2a Ed,Stroustrup,1968
+9786132925541,Computacion Grafica - Volumen II 5a Ed,Goodfellow,2019
+9783431977776,Bases de Datos Relacionales - Casos de Estudio 3a Ed,Martin,1980
+9784740378940,Mineria de Datos - Manual Tecnico 3a Ed,Russell,2024
+9797581891622,Estructuras Discretas - Volumen II 2a Ed,Ritchie,2003
+9785679552319,Arquitectura de Computadoras - Curso Completo 2a Ed,Stallings,2005
+9784945548995,Teoria de Automatas - Enfoque Practico 3a Ed,Sommerville,1966
+9787203498285,Fundamentos de Redes - Manual Tecnico 3a Ed,Wirth,1970
+9781321733952,Fundamentos de Redes - Edicion Revisada 3a Ed,Stroustrup,1966
+9782851038487,Criptografia Aplicada - Volumen II 6a Ed,Hoare,1965
+9785940270973,Optimizacion Combinatoria - Teoria y Aplicaciones 4a Ed,Ritchie,2003
+9787812306155,Inteligencia Artificial - Volumen I 5a Ed,Tanenbaum,1966
+9799545531179,Teoria de Grafos - Edicion Revisada 4a Ed,Hopcroft,1988
+9781860867873,Compiladores e Interpretes - Edicion Revisada 4a Ed,Martin,1985
+9784861598647,Computacion Grafica - Edicion Revisada 5a Ed,Norvig,2014
+9792455723382,Sistemas Distribuidos - Volumen II 2a Ed,Tarjan,1985
+9789426664591,Programacion de Sistemas - Casos de Estudio 6a Ed,Silberschatz,2002
+9786307404246,Inteligencia Artificial - Manual Tecnico 5a Ed,Dasgupta,2022
+9799244613473,Teoria de Automatas - Principios Modernos 3a Ed,Sedgewick,1986
+9782542452660,Arboles Balanceados e Indices - Manual Tecnico 6a Ed,Tanenbaum,1982
+9792563405408,Algoritmos y Estructuras de Datos - Principios Modernos 1a Ed,Sommerville,1969
+9782291176671,Sistemas Distribuidos - Fundamentos 2a Ed,Kurose,1981
+9784447745274,Estructuras Discretas - Casos de Estudio 2a Ed,Skiena,2020
+9797069884092,Metodos Numericos - Principios Modernos 2a Ed,Schildt,2001
+9784356537885,Bases de Datos Relacionales - Volumen II 3a Ed,Bentley,1994
+9786787282518,Sistemas Distribuidos - Curso Completo 2a Ed,Silberschatz,1973
+9784516535362,Arquitectura de Computadoras - Principios Modernos 2a Ed,Kurose,2001
+9797190564474,Compiladores e Interpretes - Fundamentos 4a Ed,Stallings,1981
+9785799855475,Diseno de Sistemas Operativos - Volumen I 1a Ed,Kurose,1970
+9788020729453,Diseno de Sistemas Operativos - Enfoque Practico 1a Ed,Tanenbaum,1995
+9789512010301,Diseno de Sistemas Operativos - Guia Universitaria 1a Ed,Goodfellow,1975
+9787614564623,Arquitectura de Computadoras - Volumen II 2a Ed,Garcia-Molina,1993
+9789060802663,Teoria de Grafos - Curso Completo 4a Ed,Weiss,2012
+9789009200987,Teoria de Automatas - Fundamentos 3a Ed,Ullman,1998
+9792468900688,Metodos Numericos - Volumen II 2a Ed,Tenenbaum,1967
+9799681480492,Matematicas para Computacion - Fundamentos 1a Ed,Pressman,2018
+9781350788916,Seguridad Informatica - Manual Tecnico 1a Ed,Martin,1999
+9785434350785,Arboles Balanceados e Indices - Volumen II 6a Ed,Dasgupta,1983
+9795257956460,Mineria de Datos - Curso Completo 3a Ed,Dasgupta,1984
+9782674049844,Introduccion a Lenguaje C - Manual Tecnico 6a Ed,Kleinberg,1979
+9787831048937,Mineria de Datos - Principios Modernos 3a Ed,Kurose,1998
+9782579771581,Metodos Numericos - Volumen I 2a Ed,Martin,1967
+9783436892609,Optimizacion Combinatoria - Edicion Revisada 4a Ed,Cormen,2015
+9786799199842,Diseno de Sistemas Operativos - Volumen I 1a Ed,Aho,2010
+9788390668932,Bases de Datos Relacionales - Edicion Revisada 3a Ed,Deitel,1967
+9797150363673,Compiladores e Interpretes - Guia Universitaria 4a Ed,Weiss,2009
+9785071262755,Ingenieria de Software - Casos de Estudio 4a Ed,Ramakrishnan,1997
+9789724410265,Programacion Concurrente - Volumen II 5a Ed,Bishop,2011
+9783250461432,Mineria de Datos - Fundamentos 3a Ed,Bishop,2007
+9789720245601,Computacion Grafica - Curso Completo 5a Ed,Wirth,1983
+9785212748360,Bases de Datos Relacionales - Problemas Resueltos 3a Ed,Garcia-Molina,2022
+9784641495500,Programacion de Sistemas - Principios Modernos 6a Ed,Pressman,1993
+9795374292175,Bases de Datos Relacionales - Manual Tecnico 3a Ed,Bentley,2002
+9784199495786,Diseno de Sistemas Operativos - Volumen I 1a Ed,Tanenbaum,2017
+9785566481845,Inteligencia Artificial - Enfoque Practico 5a Ed,Pressman,2022
+9785834075493,Criptografia Aplicada - Teoria y Aplicaciones 6a Ed,Hopcroft,2013
+9793057112284,Compiladores e Interpretes - Volumen II 4a Ed,Sipser,2016
+9784206616951,Teoria de Grafos - Casos de Estudio 4a Ed,Schildt,1972
+9785951637376,Seguridad Informatica - Curso Completo 1a Ed,Stroustrup,1989
+9785801506067,Introduccion a Lenguaje C - Fundamentos 6a Ed,Kleinberg,2016
+9786588768020,Optimizacion Combinatoria - Principios Modernos 4a Ed,Pressman,1999
+9782388138063,Inteligencia Artificial - Casos de Estudio 5a Ed,Knuth,2013
+9785010517458,Teoria de Grafos - Enfoque Practico 4a Ed,Kurose,1972
+9781632399540,Programacion de Sistemas - Volumen II 6a Ed,Skiena,2015
+9784260092661,Compiladores e Interpretes - Volumen I 4a Ed,Deitel,2017
+9786289403329,Mineria de Datos - Problemas Resueltos 3a Ed,Weiss,1989
+9786596853596,Ingenieria de Software - Enfoque Practico 4a Ed,Dasgupta,1978
+9787265683629,Arquitectura de Computadoras - Problemas Resueltos 2a Ed,Liskov,2021
+9784108090392,Metodos Numericos - Manual Tecnico 2a Ed,Garcia-Molina,1979
+9781089477709,Ingenieria de Software - Casos de Estudio 4a Ed,Bentley,1993
+9781116034806,Diseno de Sistemas Operativos - Manual Tecnico 1a Ed,Russell,1969
+9799529573317,Metodos Numericos - Problemas Resueltos 2a Ed,Sommerville,1971
+9784781158860,Mineria de Datos - Problemas Resueltos 3a Ed,Russell,1997
+9789105708554,Computacion Grafica - Fundamentos 5a Ed,Norvig,1965
+9784298390623,Introduccion a Lenguaje C - Curso Completo 6a Ed,Sommerville,2024
+9789083241852,Sistemas Distribuidos - Principios Modernos 2a Ed,Kleinberg,1972
+9786274163092,Ingenieria de Software - Manual Tecnico 4a Ed,Patterson,1978
+9785612982692,Computacion Grafica - Principios Modernos 5a Ed,Skiena,1991
+9789714662995,Matematicas para Computacion - Volumen I 1a Ed,Norvig,2017
+9785581095744,Estructuras Discretas - Principios Modernos 2a Ed,Kleinberg,1977
+9782623399020,Fundamentos de Redes - Manual Tecnico 3a Ed,Bishop,1985
+9782165421159,Estructuras Discretas - Enfoque Practico 2a Ed,Tenenbaum,1977
+9786084203995,Introduccion a Lenguaje C - Manual Tecnico 6a Ed,Kurose,2001
+9785480587890,Ingenieria de Software - Principios Modernos 4a Ed,Tenenbaum,2011
+9796949470141,Mineria de Datos - Enfoque Practico 3a Ed,Thareja,1975
+9782284539568,Metodos Numericos - Edicion Revisada 2a Ed,Thareja,1989
+9785782425487,Programacion de Sistemas - Casos de Estudio 6a Ed,Garcia-Molina,2023
+9785406800850,Programacion de Sistemas - Enfoque Practico 6a Ed,Bentley,1985
+9785974895364,Inteligencia Artificial - Teoria y Aplicaciones 5a Ed,Sipser,1965
+9782278242887,Algoritmos y Estructuras de Datos - Fundamentos 1a Ed,Kleinberg,1975
+9782927674519,Mineria de Datos - Guia Universitaria 3a Ed,Tarjan,2000
+9785869429094,Metodos Numericos - Guia Universitaria 2a Ed,Hopcroft,1985
+9781198310539,Diseno de Sistemas Operativos - Enfoque Practico 1a Ed,Ritchie,1988
+9795835942618,Programacion Concurrente - Problemas Resueltos 5a Ed,Sommerville,1970
+9781402650963,Optimizacion Combinatoria - Volumen II 4a Ed,Hoare,1982
+9787994125513,Analisis de Algoritmos - Enfoque Practico 5a Ed,Wirth,2023
+9799584635913,Metodos Numericos - Casos de Estudio 2a Ed,Ramakrishnan,1972
+9787506510806,Optimizacion Combinatoria - Volumen I 4a Ed,Pike,1972
+9781173018870,Analisis de Algoritmos - Volumen I 5a Ed,Hoare,1976
+9792383813056,Arquitectura de Computadoras - Volumen I 2a Ed,Knuth,2022
+9782032578894,Analisis de Algoritmos - Problemas Resueltos 5a Ed,Pressman,2020
+9787025455299,Optimizacion Combinatoria - Enfoque Practico 4a Ed,Schildt,2006
+9784981712381,Optimizacion Combinatoria - Curso Completo 4a Ed,Goodfellow,1966
+9786417464895,Fundamentos de Redes - Edicion Revisada 3a Ed,Schildt,1996
+9796113632818,Inteligencia Artificial - Casos de Estudio 5a Ed,Ullman,1972
+9789678834810,Programacion Concurrente - Teoria y Aplicaciones 5a Ed,Sedgewick,2017
+9789788889472,Seguridad Informatica - Teoria y Aplicaciones 1a Ed,Stroustrup,1999
+9781229723659,Sistemas Distribuidos - Edicion Revisada 2a Ed,Sipser,1992
+9796390477959,Ingenieria de Software - Volumen II 4a Ed,Tenenbaum,1974
+9784386653005,Inteligencia Artificial - Problemas Resueltos 5a Ed,Sipser,2018
+9781365138454,Computacion Grafica - Enfoque Practico 5a Ed,Skiena,1991
+9788266964175,Arquitectura de Computadoras - Edicion Revisada 2a Ed,Garcia-Molina,1976
+9783010088299,Optimizacion Combinatoria - Manual Tecnico 4a Ed,Schildt,1965
+9782926312603,Diseno de Sistemas Operativos - Problemas Resueltos 1a Ed,Goodfellow,1966
+9787470867982,Seguridad Informatica - Teoria y Aplicaciones 1a Ed,Wirth,1973
+9787189206416,Programacion Concurrente - Teoria y Aplicaciones 5a Ed,Liskov,2022
+9786016650743,Teoria de Grafos - Principios Modernos 4a Ed,Cormen,2015
+9787257486573,Sistemas Distribuidos - Principios Modernos 2a Ed,Kurose,1984
+9782607415074,Teoria de Automatas - Enfoque Practico 3a Ed,Cormen,2014
+9781875885329,Introduccion a Lenguaje C - Curso Completo 6a Ed,Martin,2004
+9796280725283,Seguridad Informatica - Guia Universitaria 1a Ed,Dijkstra,1986
+9786086253196,Matematicas para Computacion - Volumen II 1a Ed,Garcia-Molina,2023
+9784159509904,Criptografia Aplicada - Edicion Revisada 6a Ed,Pressman,2004
+9781551139685,Diseno de Sistemas Operativos - Volumen II 1a Ed,Thareja,1985
+9794171436195,Fundamentos de Redes - Fundamentos 3a Ed,Kleinberg,1982
+9784963931076,Teoria de Automatas - Curso Completo 3a Ed,Tarjan,1983
+9787197528555,Matematicas para Computacion - Manual Tecnico 1a Ed,Tanenbaum,1967
+9798382641676,Teoria de Grafos - Volumen I 4a Ed,Schildt,2017
+9787029171348,Ingenieria de Software - Fundamentos 4a Ed,Aho,1989
+9798750454389,Mineria de Datos - Manual Tecnico 3a Ed,Hopcroft,1978
+9792830401270,Fundamentos de Redes - Principios Modernos 3a Ed,Silberschatz,2012
+9782760891470,Programacion de Sistemas - Manual Tecnico 6a Ed,Norvig,2017
+9783826134487,Arboles Balanceados e Indices - Problemas Resueltos 6a Ed,Tarjan,2014
+9789371547642,Ingenieria de Software - Problemas Resueltos 4a Ed,Tarjan,2011
+9781594927003,Mineria de Datos - Casos de Estudio 3a Ed,Russell,1984
+9786956233136,Programacion de Sistemas - Volumen I 6a Ed,Garcia-Molina,2004
+9782353593477,Arquitectura de Computadoras - Manual Tecnico 2a Ed,Liskov,1974
+9784550110358,Criptografia Aplicada - Problemas Resueltos 6a Ed,Sipser,1968
+9789179818951,Ingenieria de Software - Volumen II 4a Ed,Goodfellow,1980
+9787904646459,Teoria de Grafos - Fundamentos 4a Ed,Cormen,1965
+9794864576528,Matematicas para Computacion - Teoria y Aplicaciones 1a Ed,Stallings,2013
+9782473360904,Metodos Numericos - Teoria y Aplicaciones 2a Ed,Aho,1968
+9789030352112,Diseno de Sistemas Operativos - Teoria y Aplicaciones 1a Ed,Garcia-Molina,2002
+9784422121864,Arboles Balanceados e Indices - Manual Tecnico 6a Ed,Tenenbaum,1987
+9782021082883,Matematicas para Computacion - Problemas Resueltos 1a Ed,Deitel,1993
+9789104446051,Algoritmos y Estructuras de Datos - Manual Tecnico 1a Ed,Pressman,2002
+9784219709596,Programacion Concurrente - Problemas Resueltos 5a Ed,Kleinberg,2018
+9787365207824,Seguridad Informatica - Manual Tecnico 1a Ed,Russell,1995
+9788720098729,Programacion de Sistemas - Edicion Revisada 6a Ed,Cormen,1977
+9788885819399,Criptografia Aplicada - Casos de Estudio 6a Ed,Weiss,1983
+9781297778032,Teoria de Grafos - Curso Completo 4a Ed,Ullman,1983
+9782960959185,Analisis de Algoritmos - Guia Universitaria 5a Ed,Ramakrishnan,1982
+9787261194518,Bases de Datos Relacionales - Volumen II 3a Ed,Garcia-Molina,1992
+9795385958305,Programacion de Sistemas - Volumen I 6a Ed,Martin,2020
+9792951724142,Computacion Grafica - Enfoque Practico 5a Ed,Ramakrishnan,1977
+9784264904182,Teoria de Automatas - Volumen II 3a Ed,Russell,1983
+9787711392686,Algoritmos y Estructuras de Datos - Manual Tecnico 1a Ed,Tarjan,2007
+9792706432940,Teoria de Automatas - Guia Universitaria 3a Ed,Wirth,1973
+9787399754486,Programacion Concurrente - Volumen I 5a Ed,Goodfellow,2013
+9797034848562,Introduccion a Lenguaje C - Curso Completo 6a Ed,Weiss,2005
+9798214533254,Introduccion a Lenguaje C - Enfoque Practico 6a Ed,Joyanes,2001
+9781645408635,Seguridad Informatica - Guia Universitaria 1a Ed,Knuth,2022
+9787174376322,Algoritmos y Estructuras de Datos - Principios Modernos 1a Ed,Pike,2011
+9783273137314,Analisis de Algoritmos - Fundamentos 5a Ed,Silberschatz,1972
+9782299715735,Computacion Grafica - Problemas Resueltos 5a Ed,Norvig,2014
+9788075161345,Programacion Concurrente - Fundamentos 5a Ed,Pike,2016
+9786864819095,Computacion Grafica - Problemas Resueltos 5a Ed,Ramakrishnan,1994
+9785383238066,Optimizacion Combinatoria - Manual Tecnico 4a Ed,Goodfellow,1981
+9781288561605,Teoria de Automatas - Manual Tecnico 3a Ed,Weiss,2008
+9782077267685,Algoritmos y Estructuras de Datos - Problemas Resueltos 1a Ed,Garcia-Molina,1993
+9793515892307,Algoritmos y Estructuras de Datos - Casos de Estudio 1a Ed,Aho,1975
+9791732357265,Mineria de Datos - Volumen I 3a Ed,Pike,1975
+9784788649989,Bases de Datos Relacionales - Problemas Resueltos 3a Ed,Norvig,1977
+9782321658863,Fundamentos de Redes - Problemas Resueltos 3a Ed,Garcia-Molina,1967
+9785186202806,Introduccion a Lenguaje C - Volumen II 6a Ed,Martin,1985
+9794401054182,Fundamentos de Redes - Volumen II 3a Ed,Martin,1976
+9799703625672,Analisis de Algoritmos - Casos de Estudio 5a Ed,Cormen,1973
+9786598498665,Seguridad Informatica - Problemas Resueltos 1a Ed,Martin,2014
+9784551270242,Teoria de Grafos - Teoria y Aplicaciones 4a Ed,Joyanes,1980
+9783338416194,Arboles Balanceados e Indices - Casos de Estudio 6a Ed,Schildt,2007
+9796840692321,Teoria de Automatas - Problemas Resueltos 3a Ed,Tenenbaum,1969
+9785902849926,Bases de Datos Relacionales - Guia Universitaria 3a Ed,Weiss,1979
+9786934666642,Fundamentos de Redes - Casos de Estudio 3a Ed,Tarjan,1992
+9786636845932,Teoria de Automatas - Principios Modernos 3a Ed,Sipser,2010
+9789348949868,Mineria de Datos - Volumen II 3a Ed,Sommerville,2010
+9789478933119,Criptografia Aplicada - Manual Tecnico 6a Ed,Martin,1997
+9798659288498,Diseno de Sistemas Operativos - Enfoque Practico 1a Ed,Pressman,1993
+9788043698101,Teoria de Automatas - Volumen I 3a Ed,Tanenbaum,2022
+9783514628533,Diseno de Sistemas Operativos - Manual Tecnico 1a Ed,Bentley,2010
+9787267784171,Matematicas para Computacion - Principios Modernos 1a Ed,Tanenbaum,2013
+9787944345312,Compiladores e Interpretes - Manual Tecnico 4a Ed,Ramakrishnan,1993
+9781950974436,Bases de Datos Relacionales - Problemas Resueltos 3a Ed,Deitel,2019
+9782763742267,Programacion Concurrente - Volumen I 5a Ed,Norvig,2010
+9786044025834,Estructuras Discretas - Manual Tecnico 2a Ed,Stallings,1987
+9783904510523,Estructuras Discretas - Fundamentos 2a Ed,Garcia-Molina,2004
+9784728731996,Fundamentos de Redes - Fundamentos 3a Ed,Sommerville,1969
+9785718030105,Seguridad Informatica - Volumen I 1a Ed,Norvig,1993
+9788851940225,Programacion de Sistemas - Teoria y Aplicaciones 6a Ed,Sipser,1998
+9787620580198,Fundamentos de Redes - Enfoque Practico 3a Ed,Hoare,1972
+9783196736847,Criptografia Aplicada - Volumen I 6a Ed,Joyanes,1989
+9783675715158,Matematicas para Computacion - Guia Universitaria 1a Ed,Garcia-Molina,2008
+9785800728033,Teoria de Automatas - Casos de Estudio 3a Ed,Ritchie,1985
+9789359389875,Arboles Balanceados e Indices - Enfoque Practico 6a Ed,Kurose,1974
+9787051187195,Seguridad Informatica - Curso Completo 1a Ed,Dijkstra,1971
+9786522364707,Algoritmos y Estructuras de Datos - Edicion Revisada 1a Ed,Ritchie,1978
+9783958604186,Fundamentos de Redes - Guia Universitaria 3a Ed,Russell,2008
+9782307192695,Estructuras Discretas - Edicion Revisada 2a Ed,Joyanes,2008
+9788769401672,Seguridad Informatica - Volumen II 1a Ed,Liskov,1983
+9786594954691,Optimizacion Combinatoria - Fundamentos 4a Ed,Garcia-Molina,2025
+9781607031468,Fundamentos de Redes - Principios Modernos 3a Ed,Wirth,1996
+9788163974017,Arquitectura de Computadoras - Volumen I 2a Ed,Martin,2015
+9783836945103,Sistemas Distribuidos - Manual Tecnico 2a Ed,Stallings,2012
+9794923996755,Mineria de Datos - Problemas Resueltos 3a Ed,Deitel,2015
+9783661763019,Arboles Balanceados e Indices - Teoria y Aplicaciones 6a Ed,Sommerville,2010
+9793440797913,Matematicas para Computacion - Volumen II 1a Ed,Ramakrishnan,2011
+9793532499923,Mineria de Datos - Volumen II 3a Ed,Tenenbaum,2002
+9781289083328,Analisis de Algoritmos - Volumen II 5a Ed,Hopcroft,1965
+9784574482745,Analisis de Algoritmos - Guia Universitaria 5a Ed,Silberschatz,1993
+9786044838137,Arquitectura de Computadoras - Guia Universitaria 2a Ed,Hoare,1991
+9785571560030,Arquitectura de Computadoras - Curso Completo 2a Ed,Hoare,1984
+9786757255146,Programacion de Sistemas - Problemas Resueltos 6a Ed,Garcia-Molina,1976
+9781853819063,Diseno de Sistemas Operativos - Casos de Estudio 1a Ed,Russell,1999
+9782350929804,Programacion Concurrente - Casos de Estudio 5a Ed,Weiss,1990
+9789797161309,Arquitectura de Computadoras - Casos de Estudio 2a Ed,Ullman,2003
+9781064247495,Estructuras Discretas - Principios Modernos 2a Ed,Dasgupta,2018
+9795657503981,Teoria de Automatas - Fundamentos 3a Ed,Dasgupta,1993
+9781597763653,Programacion de Sistemas - Principios Modernos 6a Ed,Dasgupta,1989
+9789513014254,Computacion Grafica - Volumen I 5a Ed,Bentley,1993
+9791968673696,Inteligencia Artificial - Volumen II 5a Ed,Stroustrup,1969
+9785807026392,Seguridad Informatica - Edicion Revisada 1a Ed,Weiss,1973
+9783393751605,Teoria de Automatas - Problemas Resueltos 3a Ed,Goodfellow,1985
+9785380079082,Analisis de Algoritmos - Volumen II 5a Ed,Ullman,2003
+9783759862570,Criptografia Aplicada - Manual Tecnico 6a Ed,Sedgewick,1968
+9787710942257,Ingenieria de Software - Fundamentos 4a Ed,Patterson,2001
+9781752023899,Estructuras Discretas - Volumen II 2a Ed,Hopcroft,1983
+9783004609011,Estructuras Discretas - Teoria y Aplicaciones 2a Ed,Deitel,2019
+9787578328026,Diseno de Sistemas Operativos - Casos de Estudio 1a Ed,Schildt,1993
+9795954439969,Teoria de Automatas - Casos de Estudio 3a Ed,Wirth,2024
+9785073425257,Teoria de Automatas - Teoria y Aplicaciones 3a Ed,Stallings,1994
+9784264195023,Arboles Balanceados e Indices - Volumen I 6a Ed,Thareja,1994
+9784560848562,Mineria de Datos - Manual Tecnico 3a Ed,Ullman,2009
+9784991477034,Programacion de Sistemas - Manual Tecnico 6a Ed,Pressman,1977
+9798658767062,Diseno de Sistemas Operativos - Principios Modernos 1a Ed,Ritchie,1993
+9785939688420,Metodos Numericos - Volumen II 2a Ed,Russell,1992
+9788924274455,Analisis de Algoritmos - Teoria y Aplicaciones 5a Ed,Dasgupta,1994
+9798475430699,Programacion de Sistemas - Curso Completo 6a Ed,Deitel,2022
+9782618076882,Fundamentos de Redes - Teoria y Aplicaciones 3a Ed,Norvig,2000
+9797309223360,Algoritmos y Estructuras de Datos - Problemas Resueltos 1a Ed,Joyanes,1997
+9789851375895,Fundamentos de Redes - Fundamentos 3a Ed,Martin,1972
+9787750371079,Analisis de Algoritmos - Guia Universitaria 5a Ed,Tarjan,2015
+9788099770165,Diseno de Sistemas Operativos - Curso Completo 1a Ed,Russell,2023
+9792600698558,Bases de Datos Relacionales - Edicion Revisada 3a Ed,Patterson,2009
+9782175146974,Ingenieria de Software - Curso Completo 4a Ed,Skiena,2019
+9786858211690,Ingenieria de Software - Volumen I 4a Ed,Stallings,2002
+9781682947524,Compiladores e Interpretes - Guia Universitaria 4a Ed,Kurose,2021
+9795467979006,Sistemas Distribuidos - Manual Tecnico 2a Ed,Dasgupta,1980
+9781471234804,Introduccion a Lenguaje C - Volumen II 6a Ed,Joyanes,1966
+9784311104855,Criptografia Aplicada - Guia Universitaria 6a Ed,Sedgewick,1977
+9781977015570,Analisis de Algoritmos - Edicion Revisada 5a Ed,Sommerville,2002
+9785005949011,Metodos Numericos - Teoria y Aplicaciones 2a Ed,Liskov,1970
+9787827485227,Optimizacion Combinatoria - Curso Completo 4a Ed,Bentley,2004
+9782926120024,Mineria de Datos - Edicion Revisada 3a Ed,Dijkstra,1971
+9789652122544,Arboles Balanceados e Indices - Manual Tecnico 6a Ed,Garcia-Molina,2002
+9784471235604,Arboles Balanceados e Indices - Casos de Estudio 6a Ed,Liskov,1995
+9784350466358,Seguridad Informatica - Guia Universitaria 1a Ed,Wirth,1977
+9781338914078,Ingenieria de Software - Guia Universitaria 4a Ed,Schildt,1977
+9788621025558,Arquitectura de Computadoras - Principios Modernos 2a Ed,Martin,2025
+9781838786175,Teoria de Automatas - Casos de Estudio 3a Ed,Sipser,1992
+9791900599701,Arquitectura de Computadoras - Edicion Revisada 2a Ed,Tarjan,2000
+9781926093567,Algoritmos y Estructuras de Datos - Enfoque Practico 1a Ed,Skiena,1998
+9794125242087,Analisis de Algoritmos - Manual Tecnico 5a Ed,Stallings,2022
+9785360475545,Algoritmos y Estructuras de Datos - Principios Modernos 1a Ed,Tanenbaum,1991
+9793311344932,Fundamentos de Redes - Casos de Estudio 3a Ed,Stallings,2024
+9795545150396,Analisis de Algoritmos - Fundamentos 5a Ed,Kurose,1975
+9789883345071,Seguridad Informatica - Principios Modernos 1a Ed,Bentley,2004
+9784729232874,Programacion Concurrente - Volumen II 5a Ed,Dasgupta,1971
+9785303706323,Introduccion a Lenguaje C - Fundamentos 6a Ed,Sedgewick,1996
+9794626413979,Introduccion a Lenguaje C - Volumen I 6a Ed,Ullman,1968
+9787609921073,Diseno de Sistemas Operativos - Volumen II 1a Ed,Bishop,1983
+9797739778089,Computacion Grafica - Volumen I 5a Ed,Ritchie,1967
+9792856824114,Sistemas Distribuidos - Teoria y Aplicaciones 2a Ed,Norvig,1988
+9788408255369,Analisis de Algoritmos - Curso Completo 5a Ed,Kernighan,2012
+9792903040948,Optimizacion Combinatoria - Problemas Resueltos 4a Ed,Sipser,1998
+9789537555597,Introduccion a Lenguaje C - Principios Modernos 6a Ed,Hoare,2024
+9782110931795,Fundamentos de Redes - Curso Completo 3a Ed,Sipser,2014
+9784383097949,Fundamentos de Redes - Volumen II 3a Ed,Dijkstra,1973
+9786151684139,Metodos Numericos - Manual Tecnico 2a Ed,Russell,1965
+9781251793231,Teoria de Grafos - Guia Universitaria 4a Ed,Tarjan,2007
+9786342273272,Programacion de Sistemas - Fundamentos 6a Ed,Stroustrup,2008
+9799598179137,Sistemas Distribuidos - Volumen I 2a Ed,Dasgupta,2012
+9785381748796,Programacion Concurrente - Principios Modernos 5a Ed,Pike,1966
+9783256562164,Seguridad Informatica - Casos de Estudio 1a Ed,Kurose,1985
+9786243223611,Introduccion a Lenguaje C - Volumen II 6a Ed,Sommerville,2021
+9792521386527,Arquitectura de Computadoras - Enfoque Practico 2a Ed,Tarjan,1994
+9787505338845,Metodos Numericos - Volumen II 2a Ed,Deitel,2023
+9788537031056,Inteligencia Artificial - Volumen I 5a Ed,Patterson,2011
+9782895275251,Compiladores e Interpretes - Teoria y Aplicaciones 4a Ed,Hopcroft,1978
+9783113253358,Compiladores e Interpretes - Volumen II 4a Ed,Pressman,1972
+9785773134398,Ingenieria de Software - Principios Modernos 4a Ed,Thareja,1969
+9788508669776,Criptografia Aplicada - Problemas Resueltos 6a Ed,Sedgewick,2009
+9781916874954,Mineria de Datos - Casos de Estudio 3a Ed,Knuth,2000
+9793437243591,Seguridad Informatica - Volumen II 1a Ed,Garcia-Molina,1999
+9786890976540,Fundamentos de Redes - Problemas Resueltos 3a Ed,Silberschatz,2023
+9782824567952,Arboles Balanceados e Indices - Curso Completo 6a Ed,Pressman,1979
+9788634823707,Teoria de Grafos - Problemas Resueltos 4a Ed,Dasgupta,1976
+9786317802643,Compiladores e Interpretes - Manual Tecnico 4a Ed,Norvig,1974
+9781669339649,Analisis de Algoritmos - Manual Tecnico 5a Ed,Patterson,2010
+9789842150678,Seguridad Informatica - Edicion Revisada 1a Ed,Dasgupta,1972
+9787918018655,Algoritmos y Estructuras de Datos - Curso Completo 1a Ed,Sedgewick,2013
+9786379458574,Programacion Concurrente - Manual Tecnico 5a Ed,Patterson,2006
+9799167280684,Programacion Concurrente - Guia Universitaria 5a Ed,Garcia-Molina,1993
+9781246154535,Metodos Numericos - Teoria y Aplicaciones 2a Ed,Patterson,1966
+9786659206314,Teoria de Automatas - Volumen II 3a Ed,Ullman,2009
+9791726529692,Ingenieria de Software - Edicion Revisada 4a Ed,Aho,2025
+9787577239644,Optimizacion Combinatoria - Curso Completo 4a Ed,Tenenbaum,1988
+9785360434429,Arboles Balanceados e Indices - Teoria y Aplicaciones 6a Ed,Pressman,1979
+9795296380073,Seguridad Informatica - Volumen I 1a Ed,Sommerville,2006
+9783209823076,Metodos Numericos - Enfoque Practico 2a Ed,Bentley,2010
+9781698292908,Programacion de Sistemas - Problemas Resueltos 6a Ed,Norvig,2006
+9783916028610,Mineria de Datos - Volumen II 3a Ed,Weiss,1989
+9781084776418,Ingenieria de Software - Volumen II 4a Ed,Weiss,1973
+9784830376061,Computacion Grafica - Volumen I 5a Ed,Skiena,1974
+9782994848561,Arboles Balanceados e Indices - Problemas Resueltos 6a Ed,Thareja,1973
+9787683939483,Estructuras Discretas - Teoria y Aplicaciones 2a Ed,Norvig,2003
+9793357460245,Arboles Balanceados e Indices - Fundamentos 6a Ed,Martin,1971
+9783755485612,Diseno de Sistemas Operativos - Volumen II 1a Ed,Hopcroft,1972
+9782506480678,Fundamentos de Redes - Volumen I 3a Ed,Bishop,1965
+9781775586890,Compiladores e Interpretes - Principios Modernos 4a Ed,Tenenbaum,2022
+9784129667207,Arboles Balanceados e Indices - Casos de Estudio 6a Ed,Liskov,1969
+9784480858269,Mineria de Datos - Enfoque Practico 3a Ed,Ramakrishnan,2005
+9781933360027,Programacion Concurrente - Problemas Resueltos 5a Ed,Schildt,1973
+9795976435734,Matematicas para Computacion - Volumen I 1a Ed,Knuth,1986
+9797074373291,Inteligencia Artificial - Problemas Resueltos 5a Ed,Tenenbaum,2021
+9789371652339,Ingenieria de Software - Guia Universitaria 4a Ed,Sedgewick,1973
+9798469105107,Inteligencia Artificial - Fundamentos 5a Ed,Sedgewick,1988
+9784739928323,Analisis de Algoritmos - Volumen I 5a Ed,Pike,1983
+9784579322145,Optimizacion Combinatoria - Fundamentos 4a Ed,Tenenbaum,2004
+9784220700384,Seguridad Informatica - Enfoque Practico 1a Ed,Kernighan,1978
+9783533924012,Criptografia Aplicada - Problemas Resueltos 6a Ed,Patterson,2022
+9796113562887,Estructuras Discretas - Casos de Estudio 2a Ed,Patterson,1977
+9784046851628,Ingenieria de Software - Manual Tecnico 4a Ed,Dijkstra,1993
+9789671318362,Introduccion a Lenguaje C - Guia Universitaria 6a Ed,Sipser,1986
+9796392282421,Teoria de Grafos - Casos de Estudio 4a Ed,Bentley,2021
+9781034280781,Arboles Balanceados e Indices - Volumen II 6a Ed,Russell,1978
+9792747135862,Criptografia Aplicada - Casos de Estudio 6a Ed,Ullman,1986
+9798698685753,Algoritmos y Estructuras de Datos - Guia Universitaria 1a Ed,Sedgewick,2020
+9798179517276,Introduccion a Lenguaje C - Guia Universitaria 6a Ed,Stroustrup,1981
+9789032343651,Inteligencia Artificial - Problemas Resueltos 5a Ed,Dasgupta,1980
+9788039627528,Bases de Datos Relacionales - Curso Completo 3a Ed,Bentley,2021
+9787795167248,Analisis de Algoritmos - Principios Modernos 5a Ed,Tarjan,2012
+9789737105295,Metodos Numericos - Volumen I 2a Ed,Tanenbaum,2002
+9781484053454,Arquitectura de Computadoras - Casos de Estudio 2a Ed,Tenenbaum,1987
+9794983560606,Optimizacion Combinatoria - Guia Universitaria 4a Ed,Sommerville,1970
+9782899454119,Introduccion a Lenguaje C - Enfoque Practico 6a Ed,Kleinberg,1968
+9781519591883,Arboles Balanceados e Indices - Curso Completo 6a Ed,Ullman,1994
+9788300735228,Sistemas Distribuidos - Teoria y Aplicaciones 2a Ed,Dasgupta,2008
+9787243459475,Computacion Grafica - Manual Tecnico 5a Ed,Aho,2018
+9787884134380,Ingenieria de Software - Volumen I 4a Ed,Aho,1991
+9787689056740,Estructuras Discretas - Fundamentos 2a Ed,Deitel,1999
+9786210289268,Teoria de Grafos - Problemas Resueltos 4a Ed,Bentley,1985
+9789017246878,Introduccion a Lenguaje C - Guia Universitaria 6a Ed,Norvig,2011
+9788037727503,Arquitectura de Computadoras - Volumen I 2a Ed,Garcia-Molina,1966
+9789459987056,Analisis de Algoritmos - Problemas Resueltos 5a Ed,Thareja,2022
+9785643042716,Optimizacion Combinatoria - Problemas Resueltos 4a Ed,Russell,2023
+9782733305720,Mineria de Datos - Fundamentos 3a Ed,Garcia-Molina,1989
+9787453154924,Analisis de Algoritmos - Principios Modernos 5a Ed,Ullman,2022
+9783426911792,Introduccion a Lenguaje C - Fundamentos 6a Ed,Kurose,2014
+9786239083410,Compiladores e Interpretes - Volumen II 4a Ed,Liskov,2012
+9781679217753,Teoria de Automatas - Fundamentos 3a Ed,Cormen,2009
+9788836705962,Metodos Numericos - Problemas Resueltos 2a Ed,Kurose,1996
+9782400973122,Metodos Numericos - Casos de Estudio 2a Ed,Schildt,1979
+9783948329266,Seguridad Informatica - Volumen II 1a Ed,Dasgupta,2007
+9787322552547,Arboles Balanceados e Indices - Enfoque Practico 6a Ed,Cormen,2001
+9789475057177,Fundamentos de Redes - Teoria y Aplicaciones 3a Ed,Weiss,2016
+9786902137891,Metodos Numericos - Principios Modernos 2a Ed,Tanenbaum,1991
+9787958170405,Optimizacion Combinatoria - Problemas Resueltos 4a Ed,Hopcroft,2001
+9782251822181,Teoria de Automatas - Teoria y Aplicaciones 3a Ed,Kleinberg,2014
+9786531688399,Diseno de Sistemas Operativos - Fundamentos 1a Ed,Ullman,2010
+9789280065664,Sistemas Distribuidos - Problemas Resueltos 2a Ed,Sedgewick,2019
+9787569080858,Mineria de Datos - Curso Completo 3a Ed,Silberschatz,2022
+9785983525573,Introduccion a Lenguaje C - Casos de Estudio 6a Ed,Stroustrup,1988
+9788098761669,Bases de Datos Relacionales - Teoria y Aplicaciones 3a Ed,Russell,1966
+9783681688743,Bases de Datos Relacionales - Edicion Revisada 3a Ed,Joyanes,1969
+9789048934201,Mineria de Datos - Volumen I 3a Ed,Kleinberg,2023
+9784042279266,Fundamentos de Redes - Volumen I 3a Ed,Schildt,2008
+9786204338989,Introduccion a Lenguaje C - Casos de Estudio 6a Ed,Patterson,1977
+9789345228898,Metodos Numericos - Edicion Revisada 2a Ed,Schildt,1970
+9787682394009,Analisis de Algoritmos - Edicion Revisada 5a Ed,Hopcroft,1983
+9787233145777,Diseno de Sistemas Operativos - Curso Completo 1a Ed,Goodfellow,1982
+9783624784013,Estructuras Discretas - Volumen I 2a Ed,Silberschatz,1999
+9784372109523,Algoritmos y Estructuras de Datos - Principios Modernos 1a Ed,Dijkstra,2012
+9788953074668,Criptografia Aplicada - Volumen II 6a Ed,Kurose,1990
+9784574159128,Metodos Numericos - Problemas Resueltos 2a Ed,Goodfellow,2006
+9781222438918,Mineria de Datos - Manual Tecnico 3a Ed,Ritchie,1972
+9781027999171,Computacion Grafica - Problemas Resueltos 5a Ed,Weiss,2023
+9792057151880,Compiladores e Interpretes - Principios Modernos 4a Ed,Dasgupta,2001
+9785513282167,Metodos Numericos - Fundamentos 2a Ed,Kurose,2017
+9795648636759,Sistemas Distribuidos - Enfoque Practico 2a Ed,Garcia-Molina,2000
+9783628629280,Programacion Concurrente - Curso Completo 5a Ed,Thareja,2004
+9791695479578,Teoria de Grafos - Manual Tecnico 4a Ed,Skiena,1991
+9781645371908,Sistemas Distribuidos - Guia Universitaria 2a Ed,Skiena,1996
+9784378961965,Sistemas Distribuidos - Curso Completo 2a Ed,Stallings,1973
+9786689704231,Criptografia Aplicada - Fundamentos 6a Ed,Russell,1974
+9787668663594,Compiladores e Interpretes - Volumen I 4a Ed,Pressman,2017
+9799885110744,Fundamentos de Redes - Volumen I 3a Ed,Norvig,1982
+9783921862896,Programacion de Sistemas - Guia Universitaria 6a Ed,Aho,2010
+9796557704195,Computacion Grafica - Curso Completo 5a Ed,Kernighan,1983
+9783110833485,Compiladores e Interpretes - Principios Modernos 4a Ed,Tarjan,1987
+9789150252361,Estructuras Discretas - Volumen I 2a Ed,Sommerville,2025
+9785998388194,Criptografia Aplicada - Manual Tecnico 6a Ed,Kernighan,2015
+9783953475231,Algoritmos y Estructuras de Datos - Teoria y Aplicaciones 1a Ed,Sipser,2018
+9781060994980,Compiladores e Interpretes - Problemas Resueltos 4a Ed,Skiena,2009
+9795963512448,Ingenieria de Software - Curso Completo 4a Ed,Skiena,1985
+9788665143720,Seguridad Informatica - Volumen I 1a Ed,Garcia-Molina,1971
+9794262559994,Mineria de Datos - Edicion Revisada 3a Ed,Weiss,1969
+9783396991169,Seguridad Informatica - Problemas Resueltos 1a Ed,Sommerville,1976
+9798023760520,Matematicas para Computacion - Edicion Revisada 1a Ed,Knuth,1994
+9787362242989,Estructuras Discretas - Manual Tecnico 2a Ed,Silberschatz,2024
+9783919953155,Analisis de Algoritmos - Volumen I 5a Ed,Norvig,1971
+9781484866610,Algoritmos y Estructuras de Datos - Curso Completo 1a Ed,Schildt,1999
+9785212129282,Algoritmos y Estructuras de Datos - Teoria y Aplicaciones 1a Ed,Schildt,2016
+9797044822460,Criptografia Aplicada - Principios Modernos 6a Ed,Joyanes,2004
+9789866466380,Criptografia Aplicada - Enfoque Practico 6a Ed,Dasgupta,2023
+9798872026013,Metodos Numericos - Fundamentos 2a Ed,Dasgupta,2010
+9787002631487,Sistemas Distribuidos - Manual Tecnico 2a Ed,Norvig,2012
+9784618987106,Matematicas para Computacion - Volumen II 1a Ed,Bishop,2022
+9781215826852,Diseno de Sistemas Operativos - Manual Tecnico 1a Ed,Aho,1973
+9783368020392,Programacion de Sistemas - Enfoque Practico 6a Ed,Kernighan,1967
+9784644628905,Sistemas Distribuidos - Volumen I 2a Ed,Cormen,2012
+9789810712853,Matematicas para Computacion - Teoria y Aplicaciones 1a Ed,Deitel,2025
+9784711136678,Inteligencia Artificial - Edicion Revisada 5a Ed,Bishop,1966
+9788167666505,Arboles Balanceados e Indices - Principios Modernos 6a Ed,Martin,1983
+9786696792078,Inteligencia Artificial - Volumen II 5a Ed,Sipser,1986
+9794873583418,Bases de Datos Relacionales - Curso Completo 3a Ed,Goodfellow,1995
+9791374337526,Matematicas para Computacion - Manual Tecnico 1a Ed,Sommerville,2017
+9784187059938,Arquitectura de Computadoras - Guia Universitaria 2a Ed,Weiss,1974
+9785671861020,Arquitectura de Computadoras - Edicion Revisada 2a Ed,Thareja,1987
+9791924970777,Bases de Datos Relacionales - Fundamentos 3a Ed,Kernighan,1987
+9792307660940,Compiladores e Interpretes - Enfoque Practico 4a Ed,Hopcroft,1975
+9788491039280,Matematicas para Computacion - Problemas Resueltos 1a Ed,Sipser,1991
+9788909245326,Optimizacion Combinatoria - Teoria y Aplicaciones 4a Ed,Cormen,1996
+9784885934285,Metodos Numericos - Curso Completo 2a Ed,Knuth,1971
+9793853835097,Diseno de Sistemas Operativos - Edicion Revisada 1a Ed,Weiss,1966
+9798058300326,Arboles Balanceados e Indices - Casos de Estudio 6a Ed,Kurose,1969
+9786114094319,Bases de Datos Relacionales - Principios Modernos 3a Ed,Dasgupta,2003
+9789753769914,Analisis de Algoritmos - Problemas Resueltos 5a Ed,Aho,1990
+9783194251991,Fundamentos de Redes - Volumen I 3a Ed,Deitel,1975
+9783514880801,Matematicas para Computacion - Fundamentos 1a Ed,Ullman,2019
+9785143214682,Programacion Concurrente - Volumen II 5a Ed,Kurose,2009
+9798393118334,Introduccion a Lenguaje C - Edicion Revisada 6a Ed,Ramakrishnan,1988
+9782523976994,Compiladores e Interpretes - Problemas Resueltos 4a Ed,Kurose,1970
+9788682823414,Arboles Balanceados e Indices - Manual Tecnico 6a Ed,Tenenbaum,1996
+9789696283348,Optimizacion Combinatoria - Principios Modernos 4a Ed,Aho,2019
+9785411983272,Programacion Concurrente - Curso Completo 5a Ed,Schildt,2014
+9785489624664,Metodos Numericos - Edicion Revisada 2a Ed,Kurose,1984
+9783856667214,Arboles Balanceados e Indices - Teoria y Aplicaciones 6a Ed,Stroustrup,1966
+9781155405797,Mineria de Datos - Curso Completo 3a Ed,Aho,2008
+9797623195022,Arquitectura de Computadoras - Manual Tecnico 2a Ed,Weiss,1998
+9781313505451,Computacion Grafica - Manual Tecnico 5a Ed,Bentley,1988
+9788136742520,Matematicas para Computacion - Manual Tecnico 1a Ed,Liskov,1998
+9799992728283,Compiladores e Interpretes - Volumen I 4a Ed,Sommerville,2018
+9797361163208,Analisis de Algoritmos - Edicion Revisada 5a Ed,Pressman,1965
+9788749557436,Compiladores e Interpretes - Curso Completo 4a Ed,Wirth,2018
+9782536778912,Teoria de Automatas - Volumen I 3a Ed,Stroustrup,1997
+9788621186716,Mineria de Datos - Volumen I 3a Ed,Kleinberg,2004
+9783619469154,Programacion de Sistemas - Teoria y Aplicaciones 6a Ed,Garcia-Molina,1978
+9787612104234,Inteligencia Artificial - Volumen II 5a Ed,Russell,2004
+9783554083842,Inteligencia Artificial - Casos de Estudio 5a Ed,Stallings,1993
+9793998801278,Inteligencia Artificial - Guia Universitaria 5a Ed,Norvig,1967
+9789384614454,Arquitectura de Computadoras - Volumen II 2a Ed,Skiena,1984
+9795739980129,Teoria de Grafos - Enfoque Practico 4a Ed,Norvig,2023
+9782635881407,Criptografia Aplicada - Curso Completo 6a Ed,Dasgupta,2019
+9784622016281,Programacion Concurrente - Volumen I 5a Ed,Tanenbaum,2020
+9794917991506,Arboles Balanceados e Indices - Guia Universitaria 6a Ed,Aho,1970
+9787872117890,Programacion de Sistemas - Edicion Revisada 6a Ed,Hoare,1969
+9789901823130,Mineria de Datos - Enfoque Practico 3a Ed,Knuth,2012
+9792849782155,Criptografia Aplicada - Guia Universitaria 6a Ed,Kurose,1986
+9785531456175,Arquitectura de Computadoras - Teoria y Aplicaciones 2a Ed,Schildt,2022
+9786012587135,Algoritmos y Estructuras de Datos - Problemas Resueltos 1a Ed,Bishop,1968
+9783575801678,Programacion de Sistemas - Guia Universitaria 6a Ed,Stallings,1979
+9787233744321,Programacion de Sistemas - Enfoque Practico 6a Ed,Ullman,1965
+9789227157308,Matematicas para Computacion - Principios Modernos 1a Ed,Hoare,1975
+9799960863909,Arboles Balanceados e Indices - Volumen II 6a Ed,Cormen,1995
+9798283035086,Optimizacion Combinatoria - Casos de Estudio 4a Ed,Dasgupta,1997
+9786470825039,Bases de Datos Relacionales - Volumen I 3a Ed,Stroustrup,1982
+9788704668122,Ingenieria de Software - Casos de Estudio 4a Ed,Ritchie,1971
+9789331872166,Inteligencia Artificial - Edicion Revisada 5a Ed,Garcia-Molina,1967
+9788614542406,Algoritmos y Estructuras de Datos - Edicion Revisada 1a Ed,Kernighan,1982
+9787897580518,Computacion Grafica - Enfoque Practico 5a Ed,Tanenbaum,2017
+9788323806394,Matematicas para Computacion - Enfoque Practico 1a Ed,Hoare,2011
+9784969801649,Optimizacion Combinatoria - Casos de Estudio 4a Ed,Cormen,1987
+9784350968531,Bases de Datos Relacionales - Volumen I 3a Ed,Weiss,1983
+9792536228553,Computacion Grafica - Problemas Resueltos 5a Ed,Goodfellow,2013
+9788202852672,Analisis de Algoritmos - Manual Tecnico 5a Ed,Tarjan,1979
+9786593854879,Sistemas Distribuidos - Problemas Resueltos 2a Ed,Ramakrishnan,2019
+9789132301513,Inteligencia Artificial - Fundamentos 5a Ed,Garcia-Molina,2004
+9787774028744,Ingenieria de Software - Edicion Revisada 4a Ed,Goodfellow,2022
+9793570691822,Programacion Concurrente - Enfoque Practico 5a Ed,Tanenbaum,1992
+9792716284133,Diseno de Sistemas Operativos - Volumen I 1a Ed,Sipser,2017
+9789003205681,Metodos Numericos - Manual Tecnico 2a Ed,Silberschatz,2008
+9785846166554,Seguridad Informatica - Fundamentos 1a Ed,Patterson,1970
+9786016602810,Introduccion a Lenguaje C - Manual Tecnico 6a Ed,Tarjan,2000
+9784321987479,Algoritmos y Estructuras de Datos - Volumen II 1a Ed,Deitel,2017
+9792648832419,Ingenieria de Software - Problemas Resueltos 4a Ed,Ullman,2022
+9784559682528,Introduccion a Lenguaje C - Edicion Revisada 6a Ed,Patterson,2022
+9794672908177,Computacion Grafica - Edicion Revisada 5a Ed,Tarjan,2011
+9783247548641,Algoritmos y Estructuras de Datos - Edicion Revisada 1a Ed,Weiss,1977
+9784793420740,Analisis de Algoritmos - Manual Tecnico 5a Ed,Cormen,2023
+9782144317817,Seguridad Informatica - Edicion Revisada 1a Ed,Ramakrishnan,2020
+9789006302547,Optimizacion Combinatoria - Guia Universitaria 4a Ed,Dijkstra,2011
+9789106329857,Inteligencia Artificial - Volumen I 5a Ed,Wirth,1978
+9793848571030,Teoria de Grafos - Principios Modernos 4a Ed,Kleinberg,2014
+9785038962896,Sistemas Distribuidos - Guia Universitaria 2a Ed,Liskov,2011
+9789975179751,Sistemas Distribuidos - Enfoque Practico 2a Ed,Ullman,1994
+9785556946620,Optimizacion Combinatoria - Manual Tecnico 4a Ed,Sipser,2021
+9795436430309,Seguridad Informatica - Principios Modernos 1a Ed,Knuth,2016
+9789879804025,Compiladores e Interpretes - Enfoque Practico 4a Ed,Knuth,1972
+9781022714960,Sistemas Distribuidos - Volumen II 2a Ed,Goodfellow,1999
+9793808402824,Sistemas Distribuidos - Problemas Resueltos 2a Ed,Thareja,2018
+9786232793460,Optimizacion Combinatoria - Volumen II 4a Ed,Knuth,2020
+9797861787980,Optimizacion Combinatoria - Principios Modernos 4a Ed,Silberschatz,2004
+9784811674162,Programacion Concurrente - Fundamentos 5a Ed,Patterson,2006
+9786721233385,Programacion de Sistemas - Principios Modernos 6a Ed,Thareja,2010
+9787785265756,Programacion Concurrente - Casos de Estudio 5a Ed,Ramakrishnan,1981
+9788556882271,Programacion Concurrente - Edicion Revisada 5a Ed,Knuth,1977
+9781531935276,Arboles Balanceados e Indices - Fundamentos 6a Ed,Stallings,1982
+9781242438677,Teoria de Grafos - Problemas Resueltos 4a Ed,Cormen,1991
+9793940510180,Analisis de Algoritmos - Curso Completo 5a Ed,Bishop,2017
+9793277506276,Fundamentos de Redes - Problemas Resueltos 3a Ed,Joyanes,1980
+9789765337583,Mineria de Datos - Teoria y Aplicaciones 3a Ed,Pressman,1984
+9783827509536,Criptografia Aplicada - Volumen I 6a Ed,Skiena,1987
+9784981551829,Algoritmos y Estructuras de Datos - Enfoque Practico 1a Ed,Patterson,1989
+9784273753436,Metodos Numericos - Principios Modernos 2a Ed,Deitel,2016
+9795432827660,Optimizacion Combinatoria - Fundamentos 4a Ed,Stroustrup,2025
+9783490999344,Introduccion a Lenguaje C - Problemas Resueltos 6a Ed,Weiss,1999
+9784072534458,Sistemas Distribuidos - Casos de Estudio 2a Ed,Russell,2015
+9792518935240,Arquitectura de Computadoras - Guia Universitaria 2a Ed,Stallings,1983
+9782524408142,Matematicas para Computacion - Guia Universitaria 1a Ed,Norvig,1985
+9799263312920,Arboles Balanceados e Indices - Volumen I 6a Ed,Hopcroft,1968
+9788741584720,Mineria de Datos - Volumen I 3a Ed,Bentley,1986
+9787469560436,Criptografia Aplicada - Casos de Estudio 6a Ed,Pike,2014
+9789419575231,Optimizacion Combinatoria - Guia Universitaria 4a Ed,Stroustrup,1974
+9782509426215,Programacion de Sistemas - Problemas Resueltos 6a Ed,Weiss,2023
+9785728639053,Teoria de Automatas - Curso Completo 3a Ed,Wirth,2014
+9784190443205,Criptografia Aplicada - Principios Modernos 6a Ed,Deitel,1995
+9783679104446,Compiladores e Interpretes - Fundamentos 4a Ed,Dijkstra,1969
+9782302476486,Mineria de Datos - Casos de Estudio 3a Ed,Stroustrup,2008
+9786451242572,Ingenieria de Software - Guia Universitaria 4a Ed,Kurose,2025
+9782207286784,Optimizacion Combinatoria - Enfoque Practico 4a Ed,Tarjan,1969
+9783592493030,Estructuras Discretas - Edicion Revisada 2a Ed,Russell,1997
+9786890174465,Arboles Balanceados e Indices - Problemas Resueltos 6a Ed,Pressman,2013
+9787687336998,Sistemas Distribuidos - Volumen I 2a Ed,Schildt,1999
+9785017079645,Introduccion a Lenguaje C - Problemas Resueltos 6a Ed,Weiss,1990
+9787914675395,Seguridad Informatica - Manual Tecnico 1a Ed,Sedgewick,2015
+9791473592680,Arboles Balanceados e Indices - Problemas Resueltos 6a Ed,Schildt,2002
+9782561676542,Teoria de Grafos - Edicion Revisada 4a Ed,Deitel,1987
+9785352468791,Arquitectura de Computadoras - Teoria y Aplicaciones 2a Ed,Kleinberg,2003
+9785326824820,Compiladores e Interpretes - Problemas Resueltos 4a Ed,Ullman,2000
+9785414451891,Computacion Grafica - Teoria y Aplicaciones 5a Ed,Garcia-Molina,1985
+9787611813250,Programacion Concurrente - Manual Tecnico 5a Ed,Ullman,2006
+9787424159569,Analisis de Algoritmos - Curso Completo 5a Ed,Hopcroft,2002
+9782743411923,Compiladores e Interpretes - Guia Universitaria 4a Ed,Aho,1991
+9798461030001,Matematicas para Computacion - Curso Completo 1a Ed,Hopcroft,2023
+9783018380944,Arquitectura de Computadoras - Manual Tecnico 2a Ed,Kernighan,2004
+9792932916771,Estructuras Discretas - Curso Completo 2a Ed,Bentley,2024
+9793498469619,Arboles Balanceados e Indices - Enfoque Practico 6a Ed,Tarjan,1990
+9788532650603,Sistemas Distribuidos - Fundamentos 2a Ed,Stallings,2024
+9788454465095,Sistemas Distribuidos - Principios Modernos 2a Ed,Hopcroft,2010
+9797115812888,Compiladores e Interpretes - Problemas Resueltos 4a Ed,Skiena,1965
+9786795940486,Matematicas para Computacion - Curso Completo 1a Ed,Aho,2014
+9785815533004,Inteligencia Artificial - Curso Completo 5a Ed,Goodfellow,2009
+9784097638124,Teoria de Automatas - Problemas Resueltos 3a Ed,Deitel,1974
+9793723850786,Bases de Datos Relacionales - Volumen II 3a Ed,Tarjan,1979
+9781941543795,Seguridad Informatica - Manual Tecnico 1a Ed,Ritchie,1970
+9783998642292,Matematicas para Computacion - Volumen I 1a Ed,Russell,1994
+9787020172009,Arquitectura de Computadoras - Fundamentos 2a Ed,Goodfellow,1968
+9781818950701,Inteligencia Artificial - Curso Completo 5a Ed,Sommerville,1982
+9782426788434,Sistemas Distribuidos - Casos de Estudio 2a Ed,Hoare,2008
+9783792292709,Matematicas para Computacion - Volumen I 1a Ed,Wirth,1981
+9784214993082,Ingenieria de Software - Problemas Resueltos 4a Ed,Martin,2014
+9781340340643,Programacion de Sistemas - Fundamentos 6a Ed,Norvig,2017
+9787295625453,Introduccion a Lenguaje C - Principios Modernos 6a Ed,Tanenbaum,1974
+9782748110487,Estructuras Discretas - Curso Completo 2a Ed,Schildt,1993
+9783580249748,Teoria de Automatas - Casos de Estudio 3a Ed,Hoare,1972
+9786117856334,Computacion Grafica - Teoria y Aplicaciones 5a Ed,Goodfellow,2018
+9789473546505,Optimizacion Combinatoria - Volumen II 4a Ed,Sipser,2018
+9783600246511,Criptografia Aplicada - Curso Completo 6a Ed,Pressman,2000
+9798278983699,Criptografia Aplicada - Fundamentos 6a Ed,Tarjan,2010
+9785546288976,Computacion Grafica - Principios Modernos 5a Ed,Aho,1978
+9787813751176,Arboles Balanceados e Indices - Edicion Revisada 6a Ed,Weiss,1990
+9797749690135,Estructuras Discretas - Fundamentos 2a Ed,Russell,1979
+9781199573049,Compiladores e Interpretes - Curso Completo 4a Ed,Garcia-Molina,2024
+9786854099063,Algoritmos y Estructuras de Datos - Volumen I 1a Ed,Liskov,1996
+9785261265504,Programacion de Sistemas - Problemas Resueltos 6a Ed,Ramakrishnan,2012
+9785396465077,Teoria de Automatas - Volumen I 3a Ed,Skiena,2021
+9793972574037,Computacion Grafica - Manual Tecnico 5a Ed,Goodfellow,2014
+9787858703574,Algoritmos y Estructuras de Datos - Manual Tecnico 1a Ed,Martin,2024
+9788439082514,Programacion Concurrente - Guia Universitaria 5a Ed,Liskov,2015
+9796736157040,Criptografia Aplicada - Volumen II 6a Ed,Tenenbaum,1982
+9789262682834,Sistemas Distribuidos - Fundamentos 2a Ed,Hoare,1990
+9785657109627,Diseno de Sistemas Operativos - Problemas Resueltos 1a Ed,Martin,1993
+9784407982688,Programacion Concurrente - Principios Modernos 5a Ed,Norvig,1975
+9782838979321,Bases de Datos Relacionales - Guia Universitaria 3a Ed,Hopcroft,1986
+9783501794845,Sistemas Distribuidos - Guia Universitaria 2a Ed,Joyanes,2022
+9794298780089,Bases de Datos Relacionales - Casos de Estudio 3a Ed,Garcia-Molina,1996
+9787118749380,Introduccion a Lenguaje C - Edicion Revisada 6a Ed,Dasgupta,2021
+9783453557833,Seguridad Informatica - Casos de Estudio 1a Ed,Wirth,2018
+9789576690099,Computacion Grafica - Principios Modernos 5a Ed,Joyanes,1995
+9788627301557,Mineria de Datos - Principios Modernos 3a Ed,Tarjan,1972
+9791198705570,Analisis de Algoritmos - Volumen II 5a Ed,Pike,2014
+9782995845934,Algoritmos y Estructuras de Datos - Guia Universitaria 1a Ed,Russell,1976
+9787491088625,Teoria de Grafos - Teoria y Aplicaciones 4a Ed,Hoare,1990
+9788362568208,Inteligencia Artificial - Guia Universitaria 5a Ed,Martin,1984
+9789196642706,Metodos Numericos - Enfoque Practico 2a Ed,Silberschatz,1986
+9795591142994,Introduccion a Lenguaje C - Manual Tecnico 6a Ed,Martin,1970
+9782564011111,Bases de Datos Relacionales - Principios Modernos 3a Ed,Thareja,2015
+9794366185518,Arquitectura de Computadoras - Problemas Resueltos 2a Ed,Tarjan,1967
+9783423686150,Criptografia Aplicada - Enfoque Practico 6a Ed,Pressman,2025
+9799080909679,Optimizacion Combinatoria - Volumen II 4a Ed,Garcia-Molina,2023
+9797029667697,Optimizacion Combinatoria - Manual Tecnico 4a Ed,Bishop,2012
+9782616637443,Mineria de Datos - Guia Universitaria 3a Ed,Stallings,2023
+9782014071030,Teoria de Grafos - Casos de Estudio 4a Ed,Cormen,2001
+9785373273756,Introduccion a Lenguaje C - Enfoque Practico 6a Ed,Martin,2012
+9789266744040,Arquitectura de Computadoras - Enfoque Practico 2a Ed,Pike,2010
+9781902983745,Teoria de Grafos - Teoria y Aplicaciones 4a Ed,Cormen,2001
+9782623750111,Bases de Datos Relacionales - Enfoque Practico 3a Ed,Tenenbaum,1976
+9794882658411,Bases de Datos Relacionales - Teoria y Aplicaciones 3a Ed,Patterson,2002
+9782275195896,Computacion Grafica - Guia Universitaria 5a Ed,Thareja,2023
+9789336976265,Bases de Datos Relacionales - Curso Completo 3a Ed,Tenenbaum,1998
+9789894908128,Arboles Balanceados e Indices - Volumen I 6a Ed,Skiena,2006
+9781146647953,Mineria de Datos - Edicion Revisada 3a Ed,Ullman,2018
+9798018661276,Analisis de Algoritmos - Volumen I 5a Ed,Goodfellow,2011
+9788247708576,Analisis de Algoritmos - Teoria y Aplicaciones 5a Ed,Kernighan,1969
+9782828591717,Arboles Balanceados e Indices - Principios Modernos 6a Ed,Knuth,1991
+9789185860999,Teoria de Automatas - Guia Universitaria 3a Ed,Kurose,1979
+9783641984595,Estructuras Discretas - Guia Universitaria 2a Ed,Schildt,1977
+9798207095813,Programacion de Sistemas - Fundamentos 6a Ed,Tarjan,2007
+9788797052426,Compiladores e Interpretes - Casos de Estudio 4a Ed,Sommerville,2016
+9788478293216,Analisis de Algoritmos - Problemas Resueltos 5a Ed,Pike,1970
+9785076947565,Analisis de Algoritmos - Casos de Estudio 5a Ed,Ullman,1983
+9789960414065,Compiladores e Interpretes - Edicion Revisada 4a Ed,Pike,2017
+9782748709995,Sistemas Distribuidos - Teoria y Aplicaciones 2a Ed,Sedgewick,2022
+9796501141144,Programacion de Sistemas - Edicion Revisada 6a Ed,Aho,2010
+9786099829524,Teoria de Grafos - Volumen II 4a Ed,Thareja,1998
+9787729531947,Bases de Datos Relacionales - Guia Universitaria 3a Ed,Stroustrup,2010
+9789506585938,Seguridad Informatica - Principios Modernos 1a Ed,Silberschatz,2011
+9782066210623,Arquitectura de Computadoras - Problemas Resueltos 2a Ed,Tarjan,2017
+9784552356181,Introduccion a Lenguaje C - Casos de Estudio 6a Ed,Hopcroft,1976
